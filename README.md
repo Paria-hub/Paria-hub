@@ -43,8 +43,8 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 
 1. **Comprendre** : lecture des specs et des changements, repérage des risques d'économie et de triche.
 2. **Attaquer** : double audit Red-Team code + navigateur live sur l'existant, les nouveautés et les exploits (`F5`, double-clic, homoglyphes, save tampering).
-3. **Juger** : vérification stricte des preuves console, réseau et tests unitaires avant tout verdict.
-4. **Rapporter** : correctifs tracés ligne par ligne et tests Vitest de non-régression ajoutés à la suite.
+3. **Juger** : vérification stricte des preuves console, réseau et suite de tests adaptée au projet avant tout verdict.
+4. **Rapporter** : correctifs tracés ligne par ligne et tests de non-régression ajoutés selon la stack du projet.
 
 [Documentation](https://github.com/Paria-hub/qa-red-team-agent) · [Code source](https://github.com/Paria-hub/qa-red-team-agent)
 
@@ -52,7 +52,7 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 
 ### Ma façon de travailler
 
-- **La preuve par l'exécution.** Aucune feature n'est validée sans build **TypeScript strict (`tsc --noEmit`)**, **60 tests automatisés Vitest** (invariants métier, anti-triche, simulations Monte Carlo) et contrôle réel dans le navigateur (`0` erreur console, `0` 404).
+- **La preuve par l'exécution.** Aucune feature n'est validée sans build strict, suite de tests automatisés adaptée au langage du projet (type-checking, tests unitaires, simulations) et contrôle réel dans le navigateur (`0` erreur console, `0` 404).
 - **Zéro confiance côté client.** Aucun secret ni privilège côté navigateur : les comptes, la télémétrie et les droits (`is_admin`) sont vérifiés côté **PostgreSQL** via **Row Level Security (RLS)** et fonctions **`RPC SECURITY DEFINER`** (`SET search_path = public`).
 - **Moteur découplé & résilient.** Logique métier pure séparée de l'UI React (`worldSim`, `integrityEngine`, `socialFeedEngine`, `saveManager`) avec sauvegardes atomiques à rollback et sanitisation stricte contre la corruption `localStorage`.
 - **L'IA propose, je valide.** Développement assisté par IA encadré par des **audits QA Red-Team** (détection d'exploits économie, spam, contournements `F5`, homoglyphes) avant chaque merge sur `main` et déploiement **GitHub Pages**.
