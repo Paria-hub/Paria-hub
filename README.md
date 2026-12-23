@@ -6,7 +6,7 @@
 
 ### Salut, je m'appelle **Paria** 👋
 
-**Développeur avec IA** • Passionné de **Counter-Strike**, de **jeux navigateur** et de **simulateurs esport**.
+**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)** • Simulateurs esport &amp; Web Apps.
 
 <br/>
 
