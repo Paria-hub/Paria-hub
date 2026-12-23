@@ -46,7 +46,7 @@
 
 <div align="center">
 
-**Simulateur de carrière esport Counter-Strike (2013 → 2026) jouable directement dans le navigateur.**
+**Simulateur de carrière esport Counter-Strike (2013 → 2027+) jouable directement dans le navigateur.**
 
 <br/>
 
@@ -87,7 +87,7 @@
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,supabase,git,github,vscode&theme=dark)](https://github.com/Paria-hub)
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,vitest,nodejs,supabase,git,github,vscode&theme=dark)](https://github.com/Paria-hub)
 
 </div>
 
@@ -98,7 +98,7 @@
 <div align="center">
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Paria-hub&theme=tokyonight" alt="GitHub Stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Paria-hub&theme=tokyonight" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
 
