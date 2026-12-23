@@ -1,6 +1,6 @@
 <img src="./header_paria.svg" width="100%" alt="PARIA" />
 
-[Français](./README.md) · [English](./README.en.md) · **Español** · [Português](./README.pt.md) · [Русский](./README.ru.md)
+[English](./README.md) · [Français](./README.fr.md) · **Español** · [Português](./README.pt.md) · [Русский](./README.ru.md)
 
 ### 👋 Hola, me llamo **Paria**
 
