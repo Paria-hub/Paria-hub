@@ -87,7 +87,7 @@
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,vitest,nodejs,supabase,git,github,vscode&theme=dark)](https://github.com/Paria-hub)
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,vitest,nodejs,supabase,postgres,git,github,vscode&theme=dark)](https://github.com/Paria-hub)
 
 </div>
 
