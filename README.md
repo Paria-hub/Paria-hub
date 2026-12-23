@@ -63,6 +63,19 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 
 ---
 
+### Statistiques
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paria-hub&show_icons=true&theme=github_dark&bg_color=0d1117&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&layout=compact&langs_count=6&theme=github_dark&bg_color=0d1117&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Paria-hub&theme=github-dark-blue&background=0d1117&hide_border=true&ring=f0f6fc&fire=e59b2c&currStreakLabel=e59b2c" alt="GitHub Streak" />
+</p>
+
+---
+
 ### Contact
 
 Une idée, un bug ou une question : écris-moi sur Discord, `paria1608`
