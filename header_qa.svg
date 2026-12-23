@@ -1,24 +1,54 @@
 <svg width="1200" height="210" viewBox="0 0 1200 210" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="qaTop"><polygon points="0,0 1200,0 1200,92 0,126"/></clipPath>
-    <clipPath id="qaBot"><polygon points="0,134 1200,100 1200,210 0,210"/></clipPath>
-    <pattern id="qaDots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.6" fill="#f8fafc"/>
-    </pattern>
-    <linearGradient id="qaFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <clipPath id="qaTop">
+      <polygon points="0,0 1200,0 1200,52 0,196"/>
+    </clipPath>
+    <clipPath id="qaBot">
+      <polygon points="0,203 1200,59 1200,210 0,210"/>
+    </clipPath>
+    <clipPath id="qaWedge">
+      <polygon points="730,118 1175,62 1175,198 730,198"/>
+    </clipPath>
+    <linearGradient id="qaLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#f0f6fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f0f6fc" stop-opacity="0"/>
     </linearGradient>
+    <radialGradient id="qaFade" cx="95%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#f0f6fc" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#f0f6fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f0f6fc" stop-opacity="0.06"/>
+    </radialGradient>
     <mask id="qaMask">
-      <rect x="760" y="38" width="430" height="135" fill="url(#qaFade)"/>
+      <rect x="720" y="55" width="460" height="145" fill="url(#qaFade)"/>
     </mask>
+    <!-- Bold chamfered NO-GO vector paths -->
+    <g id="nogoWord" fill="#f0f6fc">
+      <!-- N -->
+      <path d="M24,22 L64,22 L106,120 L106,22 L144,22 L144,190 L104,190 L62,92 L62,190 L24,190 Z"/>
+      <!-- O -->
+      <path d="M184,22 L272,22 L288,38 L288,174 L272,190 L184,190 L168,174 L168,38 Z M208,54 L208,158 L248,158 L248,54 Z"/>
+      <!-- - -->
+      <path d="M312,92 L372,92 L372,122 L312,122 Z"/>
+      <!-- G -->
+      <path d="M412,22 L500,22 L516,38 L516,78 L476,78 L476,54 L436,54 L436,158 L476,158 L476,122 L456,122 L456,94 L516,94 L516,174 L500,190 L412,190 L396,174 L396,38 Z"/>
+      <!-- O -->
+      <path d="M556,22 L644,22 L660,38 L660,174 L644,190 L556,190 L540,174 L540,38 Z M580,54 L580,158 L620,158 L620,54 Z"/>
+    </g>
   </defs>
+
   <rect width="1200" height="210" fill="#0d1117"/>
-  <g clip-path="url(#qaTop)">
-    <text x="16" y="158" font-family="Impact, 'Arial Black', sans-serif" font-size="146" font-weight="900" fill="#f8fafc" letter-spacing="8">NO-GO / GO</text>
+
+  <use href="#nogoWord" clip-path="url(#qaTop)"/>
+  <use href="#nogoWord" clip-path="url(#qaBot)" transform="translate(8, 2)"/>
+
+  <line x1="690" y1="112" x2="1175" y2="55" stroke="url(#qaLine)" stroke-width="2.6"/>
+
+  <g clip-path="url(#qaWedge)" mask="url(#qaMask)" fill="#f0f6fc">
+    <pattern id="qaGrid" x="0" y="0" width="16" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="3.1"/>
+      <circle cx="12" cy="11" r="2.7"/>
+    </pattern>
+    <rect x="720" y="55" width="460" height="145" fill="url(#qaGrid)"/>
   </g>
-  <g clip-path="url(#qaBot)" transform="translate(8, 2)">
-    <text x="16" y="158" font-family="Impact, 'Arial Black', sans-serif" font-size="146" font-weight="900" fill="#f8fafc" letter-spacing="8">NO-GO / GO</text>
-  </g>
-  <rect x="760" y="42" width="430" height="125" fill="url(#qaDots)" mask="url(#qaMask)"/>
 </svg>

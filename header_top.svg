@@ -1,24 +1,59 @@
 <svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="topHalf"><polygon points="0,0 1200,0 1200,98 0,132"/></clipPath>
-    <clipPath id="botHalf"><polygon points="0,140 1200,106 1200,220 0,220"/></clipPath>
-    <pattern id="dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.6" fill="#f8fafc"/>
-    </pattern>
-    <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <!-- Rising diagonal cut from bottom-left (0,206) to top-right (1200,56) -->
+    <clipPath id="cutTop">
+      <polygon points="0,0 1200,0 1200,56 0,206"/>
+    </clipPath>
+    <clipPath id="cutBot">
+      <polygon points="0,213 1200,63 1200,220 0,220"/>
+    </clipPath>
+    <!-- Wedge clip for growing halftone dots on the right -->
+    <clipPath id="wedgeDots">
+      <polygon points="730,124 1175,66 1175,208 730,208"/>
+    </clipPath>
+    <linearGradient id="slashLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#f0f6fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f0f6fc" stop-opacity="0"/>
     </linearGradient>
-    <mask id="fadeMask">
-      <rect x="660" y="40" width="520" height="145" fill="url(#dotFade)"/>
+    <radialGradient id="dotGrow" cx="95%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#f0f6fc" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#f0f6fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f0f6fc" stop-opacity="0.06"/>
+    </radialGradient>
+    <mask id="wedgeMask">
+      <rect x="720" y="60" width="460" height="150" fill="url(#dotGrow)"/>
     </mask>
+    <!-- Bold chamfered esports PARIA paths (font-independent) -->
+    <g id="pariaWord" fill="#f0f6fc">
+      <!-- P -->
+      <path d="M24,22 L128,22 L144,38 L144,106 L128,122 L64,122 L64,198 L24,198 Z M64,54 L64,90 L104,90 L104,54 Z"/>
+      <!-- A -->
+      <path d="M168,198 L194,22 L262,22 L288,198 L246,198 L241,158 L215,158 L210,198 Z M220,126 L236,126 L228,60 Z"/>
+      <!-- R -->
+      <path d="M312,22 L416,22 L432,38 L432,100 L416,116 L398,116 L434,198 L390,198 L358,120 L352,120 L352,198 L312,198 Z M352,54 L352,88 L392,88 L392,54 Z"/>
+      <!-- I -->
+      <path d="M458,22 L538,22 L538,54 L518,54 L518,166 L538,166 L538,198 L458,198 L458,166 L478,166 L478,54 L458,54 Z"/>
+      <!-- A -->
+      <path d="M562,198 L588,22 L656,22 L682,198 L640,198 L635,158 L609,158 L604,198 Z M614,126 L630,126 L622,60 Z"/>
+    </g>
   </defs>
+
   <rect width="1200" height="220" fill="#0d1117"/>
-  <g clip-path="url(#topHalf)">
-    <text x="16" y="168" font-family="Impact, 'Arial Black', sans-serif" font-size="168" font-weight="900" fill="#f8fafc" letter-spacing="10">PARIA</text>
+
+  <!-- Top & bottom sliced halves -->
+  <use href="#pariaWord" clip-path="url(#cutTop)"/>
+  <use href="#pariaWord" clip-path="url(#cutBot)" transform="translate(8, 2)"/>
+
+  <!-- Thin extending diagonal slash line -->
+  <line x1="708" y1="117" x2="1175" y2="59" stroke="url(#slashLineGrad)" stroke-width="2.6"/>
+
+  <!-- Staggered halftone dots growing left->right inside the wedge -->
+  <g clip-path="url(#wedgeDots)" mask="url(#wedgeMask)" fill="#f0f6fc">
+    <pattern id="halftoneGrid" x="0" y="0" width="16" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="3.1"/>
+      <circle cx="12" cy="11" r="2.7"/>
+    </pattern>
+    <rect x="720" y="60" width="460" height="150" fill="url(#halftoneGrid)"/>
   </g>
-  <g clip-path="url(#botHalf)" transform="translate(8, 2)">
-    <text x="16" y="168" font-family="Impact, 'Arial Black', sans-serif" font-size="168" font-weight="900" fill="#f8fafc" letter-spacing="10">PARIA</text>
-  </g>
-  <rect x="660" y="45" width="520" height="135" fill="url(#dots)" mask="url(#fadeMask)"/>
 </svg>
