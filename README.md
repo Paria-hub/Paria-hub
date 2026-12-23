@@ -2,7 +2,11 @@
 
 **Français** · [English](https://paria-hub.github.io/cs2-life-sim/?lang=en) · [Español](https://paria-hub.github.io/cs2-life-sim/?lang=es) · [Português](https://paria-hub.github.io/cs2-life-sim/?lang=pt) · [Русский](https://paria-hub.github.io/cs2-life-sim/?lang=ru)
 
-Je crée des jeux web et des outils de QA, en TypeScript et avec l'aide de l'IA.
+### 👋 Salut, je m'appelle **Paria**
+
+**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+
+🎮 Je conçois, teste et déploie des **simulateurs esport** &amp; **applications web typées** jouables directement dans le navigateur — propres, sécurisées et vérifiées par **QA Red-Team automatisée**.
 
 ---
 
