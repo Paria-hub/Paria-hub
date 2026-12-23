@@ -33,12 +33,13 @@
 
 ## 💬 À propos
 
-> **Salut !** Je m'appelle **Paria** et je suis **développeur avec IA**.
-> Je conçois des projets web complets, des jeux et des simulateurs interactifs jouables directement dans le navigateur — rapides, propres et régulièrement mis à jour.
+> **Salut !** Je m'appelle **Paria**, **AI-Assisted Software Engineer** passionné par les **simulateurs esport**, les **SPA typées** et les **architectures web modernes**.
+> Je conçois, teste et déploie des applications complètes jouables directement dans le navigateur — propres, sécurisées et maintenables.
 
-- 🎮 **Focus actuel** : [CS2 Life Sim — Road to Tier 1](https://paria-hub.github.io/cs2-life-sim/) (**v0.0.1**)
-- 🤖 **Workflow** : Développement assisté par IA + tests QA en direct + déploiement continu via **GitHub Pages**
-- 🌍 **Langues** : Français / Anglais (le jeu s'adapte automatiquement à la langue Windows !)
+- 🎮 **Focus actuel** : [CS2 Life Sim — Road to Tier 1](https://paria-hub.github.io/cs2-life-sim/) (**`v0.0.1`**)
+- 🤖 **Workflow** : Développement assisté par IA · revue de code · QA navigateur automatisée · **CI/CD GitHub Actions → GitHub Pages**
+- 🛡️ **Approche backend** : **Supabase (PostgreSQL)** · **Row Level Security (RLS)** · fonctions **PL/pgSQL / RPC `SECURITY DEFINER`** · **RBAC**
+- 🌍 **Internationalisation** : i18n automatique (`FR` / `EN` / `ES` / `PT` / `RU`)
 
 <p align="center"><img src="./divider.svg" width="85%" alt="" /></p>
 
@@ -46,13 +47,15 @@
 
 <div align="center">
 
-**Simulateur de carrière esport Counter-Strike (2013 → 2027+) jouable directement dans le navigateur.**
+**Simulateur de carrière esport Counter-Strike (`CS:GO → CS2`, `2013 → 2027+`) jouable directement dans le navigateur.**
 
 <br/>
 
 [![Version](https://img.shields.io/badge/Version-v0.0.1-e59b2c?style=flat-square)](https://github.com/Paria-hub/cs2-life-sim)
 [![Live](https://img.shields.io/badge/Live-GitHub%20Pages-22c55e?style=flat-square&logo=githubpages&logoColor=white)](https://paria-hub.github.io/cs2-life-sim/)
-[![Backend](https://img.shields.io/badge/Top%20100-Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://paria-hub.github.io/cs2-life-sim/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Paria-hub/cs2-life-sim)
+[![Tests](https://img.shields.io/badge/Vitest-50%20passed-6e9f18?style=flat-square&logo=vitest&logoColor=white)](https://github.com/Paria-hub/cs2-life-sim)
+[![Backend](https://img.shields.io/badge/Supabase-PostgreSQL%20%2B%20RLS-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://paria-hub.github.io/cs2-life-sim/)
 
 <br/>
 
@@ -68,10 +71,33 @@
 
 <br/>
 
-- **Académies Pro (< 18 ans)** : 24 académies par époque (2013 → 2026), score de Hype, **United21 / EPL / CCT / WePlay Academy League**, scrims vs équipe première & chimie des 4 coéquipiers.
-- **FACEIT & ESEA complets** : Knife Round officiel (`!stay` / `!switch`), échelle **ESEA `D- → Rank S`**, algorithme de Tilt & planning **6 AP**.
-- **Contrats NBA 2K & Rivalités** : objectifs T3/T2/T1/Top 5 (**2 Majors en 2 ans**), remplacement de joueurs **`5★`**, quête **GOAT de la Team** & DMs rivaux.
-- **Pick'Em & Top 100 mondial** : classement en direct propulsé par **Supabase** + **4 emplacements de sauvegarde locaux**.
+### Architecture & Ingénierie
+
+| Couche | Implémentation technique |
+| :--- | :--- |
+| **Frontend** | **React 18**, **TypeScript (`strict`)**, **Vite 6** (code-splitting & lazy-loading, `0` warning), **PWA installable**, **i18n** auto (`5` langues). |
+| **Moteur de simulation** | Modules purs découplés (`worldSim`, `balanceEngine`, `majorQualification`, `coachProposals`, `socialEngine`, `betrayalEngine`) : déclin d'âge irréversible (`30+ / 34+`), règle **ESIC / 322**, anti-exploit (`F5` draft persistence). |
+| **Backend & Sécurité** | **Supabase Auth**, **PostgreSQL + RLS strict**, RPC `SECURITY DEFINER` (`admin_reset_stats`, `ping_online_presence`), **RBAC (`is_admin`)**, télémétrie prod-only (filtrée sur `DEV` / `localhost` / `webdriver`) & présence temps réel dédupliquée. |
+| **Qualité & CI/CD** | **50 tests Vitest** dont **QA Gate `480/480`** rosters historiques et test **Monte Carlo (`10 000` tirages, `EV < prix`)**, **ErrorBoundary**, **GitHub Actions → GitHub Pages**. |
+
+### Points clés gameplay (`2013 → 2027+`)
+
+- **480 rosters HLTV authentiques** (`15` ères × `32` équipes), **107 logos Pixel Art `32×32`** adaptatifs par année & vitrine trophées `16×16` (Majors, Big Events, MVPs, Top 20, Grand Slam).
+- **Simulation mondiale persistante** : points HLTV (`0–1 000 pts`), `Butterfly Effect` synchronisé, **paris intégrés `Team A vs Team B`** (cotes dynamiques) & **Pick'Em** (`Classic 16 GSL` / `RMR 24` / `VRS 32`).
+- **Structure & Coach** : trésorerie `orgLedger`, LANs locales réelles (`Pixel LAN Colmar`, `Gamers Assembly`, `Lyon e-Sport`…), montée `Amateur → T3 → T2 → T1` & déblocage **`Coach (HoF)`**.
+- **Écosystème complet** : Gala **HLTV Awards** (4 scènes), Académies (`14–17 ans`), Rivalités & Trahisons (**Nemesis AI**), caisses filtrées par ère & **4 slots locaux atomiques** avec rollback.
+
+### Principes d'ingénierie
+
+- **Strict Typing & Pure Logic** : contrats TypeScript centralisés (`src/types/game.ts`) et règles métier isolées des composants UI.
+- **Zero-Trust Client RBAC** : aucun secret ni mot de passe admin côté bundle ; permissions vérifiées côté serveur **PostgreSQL (RLS / RPC)**.
+- **Automated QA Gates** : build TypeScript strict, tests unitaires / Monte Carlo et vérification E2E navigateur avant publication.
+
+### Roadmap
+
+- 🎮 Gameplay dédié du rôle principal **`Coach`** (draft, timeouts live, anti-strat, budget d'org & *Coach of the Year*).
+- 🪙 Stickers autographiés & Capsules Major (royalties Valve dynamiques).
+- 🎙️ Interviews post-match à impact médiatique (Fans, Loyauté, Chimie, Sponsors).
 
 <p align="center">
   <a href="https://paria-hub.github.io/cs2-life-sim/"><b>▶ Lancer le jeu</b></a> ·
@@ -79,7 +105,7 @@
 </p>
 
 > [!NOTE]
-> Chaque joueur possède ses propres sauvegardes privées dans son navigateur. Les mises à jour sont déployées automatiquement sur **GitHub Pages** (`F5` / `Ctrl + F5`).
+> **Confidentialité & déploiement** : sauvegardes privées locales par navigateur (rollback atomique), email utilisateur jamais affiché publiquement (pseudo uniquement), mises à jour déployées en continu sur **GitHub Pages** (`Ctrl + Shift + R`).
 
 <p align="center"><img src="./divider.svg" width="85%" alt="" /></p>
 
