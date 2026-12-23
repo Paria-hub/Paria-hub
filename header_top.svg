@@ -1,30 +1,24 @@
-<svg width="1200" height="210" viewBox="0 0 1200 210" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1019"/>
-      <stop offset="55%" stop-color="#132033"/>
-      <stop offset="100%" stop-color="#1d2d44"/>
+    <clipPath id="topHalf"><polygon points="0,0 1200,0 1200,98 0,132"/></clipPath>
+    <clipPath id="botHalf"><polygon points="0,140 1200,106 1200,220 0,220"/></clipPath>
+    <pattern id="dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#f8fafc"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e59b2c" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e59b2c" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#4c96eb" stop-opacity="0"/>
-    </linearGradient>
+    <mask id="fadeMask">
+      <rect x="660" y="40" width="520" height="145" fill="url(#dotFade)"/>
+    </mask>
   </defs>
-  <path d="M0,0 L1200,0 L1200,152 Q900,210 600,166 T0,168 Z" fill="url(#bgGrad)"/>
-  <path d="M0,168 Q300,124 600,166 T1200,152" fill="none" stroke="url(#amberLine)" stroke-width="3.5"/>
-  <!-- Subtle tactical grid -->
-  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
-    <line x1="150" y1="0" x2="150" y2="170"/>
-    <line x1="300" y1="0" x2="300" y2="170"/>
-    <line x1="450" y1="0" x2="450" y2="170"/>
-    <line x1="600" y1="0" x2="600" y2="170"/>
-    <line x1="750" y1="0" x2="750" y2="170"/>
-    <line x1="900" y1="0" x2="900" y2="170"/>
-    <line x1="1050" y1="0" x2="1050" y2="170"/>
+  <rect width="1200" height="220" fill="#0d1117"/>
+  <g clip-path="url(#topHalf)">
+    <text x="16" y="168" font-family="Impact, 'Arial Black', sans-serif" font-size="168" font-weight="900" fill="#f8fafc" letter-spacing="10">PARIA</text>
   </g>
-  <circle cx="1010" cy="70" r="95" fill="#e59b2c" opacity="0.08"/>
-  <circle cx="190" cy="60" r="85" fill="#4c96eb" opacity="0.08"/>
-  <text x="600" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="900" fill="#f8fafc" text-anchor="middle" letter-spacing="1.5">Paria<tspan fill="#e59b2c">-hub</tspan></text>
-  <text x="600" y="128" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#94a3b8" text-anchor="middle" letter-spacing="2.4">AI-ASSISTED SOFTWARE ENGINEER • TYPESCRIPT • REACT • SUPABASE</text>
+  <g clip-path="url(#botHalf)" transform="translate(8, 2)">
+    <text x="16" y="168" font-family="Impact, 'Arial Black', sans-serif" font-size="168" font-weight="900" fill="#f8fafc" letter-spacing="10">PARIA</text>
+  </g>
+  <rect x="660" y="45" width="520" height="135" fill="url(#dots)" mask="url(#fadeMask)"/>
 </svg>
