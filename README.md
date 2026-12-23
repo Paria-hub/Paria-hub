@@ -11,7 +11,7 @@
 <br/>
 
 <a href="https://paria-hub.github.io/cs2-life-sim/">
-  <img src="https://img.shields.io/badge/Jouer-CS2%20Life%20Sim%20V19.2-e59b2c?style=for-the-badge&logo=counterstrike&logoColor=0b1019" alt="Play CS2 Life Sim" />
+  <img src="https://img.shields.io/badge/Jouer-CS2%20Life%20Sim%20v0.0.1-e59b2c?style=for-the-badge&logo=counterstrike&logoColor=0b1019" alt="Play CS2 Life Sim" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=Paria-hub&color=e59b2c&style=for-the-badge&label=VUES" alt="Profile Views" />
 
@@ -36,7 +36,7 @@
 > **Salut !** Je m'appelle **Paria** et je suis **développeur avec IA**.
 > Je conçois des projets web complets, des jeux et des simulateurs interactifs jouables directement dans le navigateur — rapides, propres et régulièrement mis à jour.
 
-- 🎮 **Focus actuel** : [CS2 Life Sim — Road to Tier 1](https://paria-hub.github.io/cs2-life-sim/) (**V19.2**)
+- 🎮 **Focus actuel** : [CS2 Life Sim — Road to Tier 1](https://paria-hub.github.io/cs2-life-sim/) (**v0.0.1**)
 - 🤖 **Workflow** : Développement assisté par IA + tests QA en direct + déploiement continu via **GitHub Pages**
 - 🌍 **Langues** : Français / Anglais (le jeu s'adapte automatiquement à la langue Windows !)
 
@@ -50,7 +50,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Version-V19.2-e59b2c?style=flat-square)](https://github.com/Paria-hub/cs2-life-sim)
+[![Version](https://img.shields.io/badge/Version-v0.0.1-e59b2c?style=flat-square)](https://github.com/Paria-hub/cs2-life-sim)
 [![Live](https://img.shields.io/badge/Live-GitHub%20Pages-22c55e?style=flat-square&logo=githubpages&logoColor=white)](https://paria-hub.github.io/cs2-life-sim/)
 [![Backend](https://img.shields.io/badge/Top%20100-Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://paria-hub.github.io/cs2-life-sim/)
 
