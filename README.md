@@ -1,6 +1,6 @@
 <img src="./header_paria.svg" width="100%" alt="PARIA" />
 
-**Français** · [English](https://paria-hub.github.io/cs2-life-sim/?lang=en) · [Español](https://paria-hub.github.io/cs2-life-sim/?lang=es) · [Português](https://paria-hub.github.io/cs2-life-sim/?lang=pt) · [Русский](https://paria-hub.github.io/cs2-life-sim/?lang=ru)
+**Français** · [English](./README.en.md) · [Español](./README.es.md) · [Português](./README.pt.md) · [Русский](./README.ru.md)
 
 ### 👋 Salut, je m'appelle **Paria**
 
