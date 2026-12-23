@@ -35,7 +35,7 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 
 ### QA Red Team & Fiabilité
 
-<img src="./header_qa.svg" width="100%" alt="NO-GO / GO — QA Red Team" />
+<img src="./header_nogo.svg" width="100%" alt="NO-GO — QA Red Team" />
 
 **Un workflow d'audit QA qui attaque mes projets avant les joueurs, puis rend un verdict `GO` ou `NO-GO`.**
 
