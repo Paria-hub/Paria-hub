@@ -33,9 +33,11 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 
 ---
 
-### QA Red Team & Fiabilité
+### QA Red Team Agent
 
-<img src="./header_nogo.svg" width="100%" alt="NO-GO — QA Red Team" />
+<a href="https://github.com/Paria-hub/qa-red-team-agent">
+  <img src="./header_nogo.svg" width="100%" alt="NO-GO — QA Red Team Agent" />
+</a>
 
 **Un workflow d'audit QA qui attaque mes projets avant les joueurs, puis rend un verdict `GO` ou `NO-GO`.**
 
@@ -43,6 +45,8 @@ TypeScript strict, React 18, Vite 6 et Supabase (PostgreSQL + RLS). Les règles 
 2. **Attaquer** : double audit Red-Team code + navigateur live sur l'existant, les nouveautés et les exploits (`F5`, double-clic, homoglyphes, save tampering).
 3. **Juger** : vérification stricte des preuves console, réseau et tests unitaires avant tout verdict.
 4. **Rapporter** : correctifs tracés ligne par ligne et tests Vitest de non-régression ajoutés à la suite.
+
+[Documentation](https://github.com/Paria-hub/qa-red-team-agent) · [Code source](https://github.com/Paria-hub/qa-red-team-agent)
 
 ---
 
