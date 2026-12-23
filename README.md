@@ -1,4 +1,4 @@
-<img src="./header_top.png" width="100%" alt="PARIA" />
+<img src="./header_paria.svg" width="100%" alt="PARIA" />
 
 **Français** · [English](https://paria-hub.github.io/cs2-life-sim/?lang=en) · [Español](https://paria-hub.github.io/cs2-life-sim/?lang=es) · [Português](https://paria-hub.github.io/cs2-life-sim/?lang=pt) · [Русский](https://paria-hub.github.io/cs2-life-sim/?lang=ru)
 
