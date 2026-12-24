@@ -1,87 +1,73 @@
-<img src="./header_paria.svg" width="100%" alt="PARIA" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/paria-dark.svg">
+  <img src="./assets/paria-light.svg" width="100%" alt="Paria">
+</picture>
 
-**English** · [Français](./README.fr.md) · [Español](./README.es.md) · [Português](./README.pt.md) · [Русский](./README.ru.md)
+**English** · [Français](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.fr.md) · [Español](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.es.md) · [Português](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.pt.md) · [Deutsch](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.de.md) · [Русский](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.ru.md)
 
-### 👋 Hi, I'm **Paria**
+I build web games and QA tools, in TypeScript and with help from AI.
 
-**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+## CS2 Life Sim
 
-🎮 I design, test, and ship **esports simulators** &amp; **typed web applications** playable directly in the browser — clean, secure, and verified by **automated QA Red-Team audits**.
+<p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=en">
+  <img src="./assets/cs2-or.jpg" width="100%" alt="A team standing in front of a trophy in an esports arena">
+</a></p>
 
----
+**A Counter-Strike pro career, from 2013 to 2027, playable in the browser.**
 
-### CS2 Life Sim
+**480** historical rosters · **15** eras · **5** languages · **63** automated tests
 
-<a href="https://paria-hub.github.io/cs2-life-sim/">
-  <img src="./hero-arena.jpg" width="100%" alt="CS2 Life Sim — Road to Tier 1" />
-</a>
+- **A world that moves without you**: rankings, transfers and Majors carry on season after season
+- **A full career**: from local LANs to Tier 1, with academies, rivalries and betrayals
+- **Betting and Pick'Em**: dynamic odds and three Major formats
+- **A proper season finale**: an HLTV Awards gala and a trophy cabinet
 
-**A Counter-Strike pro player career, from 2013 to 2027+, playable in the browser.**
+Strict TypeScript, React and Supabase. Game rules are kept apart from the interface, permissions are checked on the server, and 63 automated tests cover the project.
 
-`480 historical rosters` · `15 eras` · `5 languages` · `60 automated tests`
+**Coming next**: a real Coach mode, autographed stickers and post-match interviews.
 
-- **A living world around you**: HLTV rankings, AI transfers (*Butterfly Effect*), and Majors progress season after season.
-- **A complete career**: from local LANs to Tier 1, with academies (`< 18`), rivalries, betrayals, and `Role × Map` scenarios (`MR15` / `MR12`).
-- **Betting, Pick'Em & 𝕏 Pulse**: dynamic odds, three Major formats (`Classic 16` / `RMR 24` / `VRS 32`), and a procedural social feed.
-- **A staged end of season**: HLTV Awards gala, Pixel Art trophy showcase, and permanent Hall of Fame.
+[**Play**](https://paria-hub.github.io/cs2-life-sim/?lang=en) · [Source code](https://github.com/Paria-hub/cs2-life-sim)
 
-Strict TypeScript, React 18, Vite 6, and Supabase (PostgreSQL + RLS). Game rules are decoupled from the UI, admin rights are verified server-side, and **60 automated Vitest tests** cover the project (`0` build warnings).
-
-**Next up**: a full Coach mode (`HoF`), autographed stickers with royalties, and a dedicated LAN-ban banner.
-
-[Play](https://paria-hub.github.io/cs2-life-sim/) · [Source code](https://github.com/Paria-hub/cs2-life-sim)
-
----
-
-### QA Red Team Agent
+## QA Red Team Agent
 
 <a href="https://github.com/Paria-hub/qa-red-team-agent">
-  <img src="./header_nogo.svg" width="100%" alt="NO-GO — QA Red Team Agent" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nogo-dark.svg">
+  <img src="./assets/nogo-light.svg" width="100%" alt="NO-GO">
+</picture>
 </a>
 
-**A QA audit workflow that attacks my projects before players do, then delivers a `GO` or `NO-GO` verdict.**
+**A QA agent that attacks a video game before its players do, then returns a GO or NO-GO verdict.**
 
-1. **Understand**: read specs and changes, spot economy and cheat risks.
-2. **Attack**: dual Red-Team audit on code + live browser across existing features, new additions, and exploits (`F5`, double-click, homoglyphs, save tampering).
-3. **Judge**: strict verification of console, network, and project-appropriate test suite evidence before any verdict.
-4. **Report**: line-by-line traced fixes and regression tests added according to the project stack.
+1. **Understand**: it identifies the project's engine, language and test tools, then maps the risks
+2. **Attack**: 1 to 6 agents test existing features, new ones and weak spots, using the project's own commands
+3. **Judge**: a fresh agent repeats the audit; with no proof of execution, nothing passes
+4. **Report**: a clear report, and a memory of bugs for next time
 
-[Documentation](https://github.com/Paria-hub/qa-red-team-agent) · [Source code](https://github.com/Paria-hub/qa-red-team-agent)
+**Designed to adapt to your project:** TypeScript, Python, C#, Rust, Go, Java, Unity, Godot, and more
 
----
+Markdown and JavaScript, no dependencies, works with any AI model. Nothing starts without human approval.
 
-### How I work
+[**Documentation**](https://github.com/Paria-hub/qa-red-team-agent) · [Source code](https://github.com/Paria-hub/qa-red-team-agent)
 
-- **Proof through execution.** No feature is validated without a strict build, an automated test suite tailored to the project's language (type-checking, unit tests, simulations), and real browser verification (`0` console errors, `0` 404s).
-- **Zero client-side trust.** No secrets or privileges in the browser: accounts, telemetry, and permissions (`is_admin`) are verified on **PostgreSQL** via **Row Level Security (RLS)** and **`RPC SECURITY DEFINER`** functions (`SET search_path = public`).
-- **Decoupled & resilient engine.** Pure business logic separated from the React UI (`worldSim`, `integrityEngine`, `socialFeedEngine`, `saveManager`) with atomic rollback saves and strict sanitization against `localStorage` corruption.
-- **AI proposes, I validate.** AI-assisted development backed by **QA Red-Team audits** (economy exploits, spam, `F5` bypasses, homoglyphs) before every merge to `main` and **GitHub Pages** deployment.
+## How I work
 
----
+- **Proof first.** A test with no record of running does not count.
+- **Nothing sensitive in the client.** Permissions are checked by the database.
+- **AI suggests, I decide.** Code review and tests before every release.
 
-### Skills
+## Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,vitest,js,supabase,postgres,git,html,css&theme=dark" alt="Tech stack" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+</picture>
 
----
+## Contact
 
-### Stats
+An idea, a bug or a question? Message me on Discord: `paria1608`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paria-hub&show_icons=true&theme=github_dark&bg_color=0d1117&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&layout=compact&langs_count=6&theme=github_dark&bg_color=0d1117&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Paria-hub&theme=github-dark-blue&background=0d1117&hide_border=true&ring=f0f6fc&fire=e59b2c&currStreakLabel=e59b2c" alt="GitHub Streak" />
-</p>
-
----
-
-### Contact
-
-An idea, a bug, or a question: message me on Discord, `paria1608`
-
-<img src="./header_bottom.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fin-dark.svg">
+  <img src="./assets/fin-light.svg" width="100%" alt="">
+</picture>

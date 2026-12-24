@@ -1,87 +1,73 @@
-<img src="./header_paria.svg" width="100%" alt="PARIA" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/paria-dark.svg">
+  <img src="./assets/paria-light.svg" width="100%" alt="Paria">
+</picture>
 
-[English](./README.md) · [Français](./README.fr.md) · [Español](./README.es.md) · **Português** · [Русский](./README.ru.md)
+[English](https://github.com/Paria-hub) · [Français](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.fr.md) · [Español](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.es.md) · **Português** · [Deutsch](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.de.md) · [Русский](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.ru.md)
 
-### 👋 Olá, eu me chamo **Paria**
+Crio jogos web e ferramentas de QA, em TypeScript e com a ajuda da IA.
 
-**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+## CS2 Life Sim
 
-🎮 Eu projeto, testo e implanto **simuladores de esports** e **aplicações web tipadas** jogáveis diretamente no navegador — limpas, seguras e verificadas por **auditorias QA Red-Team automatizadas**.
+<p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=pt">
+  <img src="./assets/cs2-or.jpg" width="100%" alt="Uma equipe diante de um troféu em uma arena de esports">
+</a></p>
 
----
+**Uma carreira de jogador profissional de Counter-Strike, de 2013 a 2027, jogável no navegador.**
 
-### CS2 Life Sim
+**480** elencos históricos · **15** épocas · **5** idiomas · **63** testes automatizados
 
-<a href="https://paria-hub.github.io/cs2-life-sim/">
-  <img src="./hero-arena.jpg" width="100%" alt="CS2 Life Sim — Road to Tier 1" />
-</a>
+- **Um mundo que segue sem você**: ranking, transferências e Majors avançam temporada após temporada
+- **Uma carreira completa**: das LANs locais ao Tier 1, com academias, rivalidades e traições
+- **Apostas e Pick'Em**: odds dinâmicas e três formatos de Major
+- **Um fim de temporada com gala**: os HLTV Awards e uma vitrine de troféus
 
-**Uma carreira de jogador profissional de Counter-Strike, de 2013 a 2027+, jogável no navegador.**
+TypeScript estrito, React e Supabase. As regras do jogo ficam separadas da interface, as permissões são verificadas no servidor e 63 testes automatizados cobrem o projeto.
 
-`480 elencos históricos` · `15 eras` · `5 idiomas` · `60 testes automatizados`
+**Próximos passos**: um verdadeiro modo Coach, stickers autografados e entrevistas pós-jogo.
 
-- **Um mundo que vive sem você**: ranking HLTV, transferências da IA (*Butterfly Effect*) e Majors avançam temporada após temporada.
-- **Uma carreira completa**: de LANs locais ao Tier 1, com academias (`< 18 anos`), rivalidades, traições e cenários `Função × Mapa` (`MR15` / `MR12`).
-- **Apostas, Pick'Em e 𝕏 Pulse**: odds dinâmicas, três formatos de Major (`Classic 16` / `RMR 24` / `VRS 32`) e feed social procedural.
-- **Um fim de temporada em cena**: gala do HLTV Awards, vitrine de troféus em Pixel Art e Hall of Fame permanente.
+[**Jogar**](https://paria-hub.github.io/cs2-life-sim/?lang=pt) · [Código-fonte](https://github.com/Paria-hub/cs2-life-sim)
 
-TypeScript estrito, React 18, Vite 6 e Supabase (PostgreSQL + RLS). As regras do jogo são separadas da interface, os privilégios de admin são verificados no servidor e **60 testes automatizados Vitest** cobrem o projeto (`0` warnings de build).
-
-**Próximo passo**: um modo Coach completo (`HoF`), stickers autografados com royalties e um banner dedicado para LAN-ban.
-
-[Jogar](https://paria-hub.github.io/cs2-life-sim/) · [Código-fonte](https://github.com/Paria-hub/cs2-life-sim)
-
----
-
-### QA Red Team Agent
+## QA Red Team Agent
 
 <a href="https://github.com/Paria-hub/qa-red-team-agent">
-  <img src="./header_nogo.svg" width="100%" alt="NO-GO — QA Red Team Agent" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nogo-dark.svg">
+  <img src="./assets/nogo-light.svg" width="100%" alt="NO-GO">
+</picture>
 </a>
 
-**Um fluxo de auditoria QA que ataca meus projetos antes dos jogadores e emite um veredito `GO` ou `NO-GO`.**
+**Um agente de QA que ataca um jogo antes dos jogadores e depois dá um veredito GO ou NO-GO.**
 
-1. **Compreender**: leitura das specs e alterações, identificação de riscos de economia e trapaça.
-2. **Atacar**: dupla auditoria Red-Team no código + navegador ao vivo sobre o existente, novidades e exploits (`F5`, duplo clique, homóglifos, adulteração de saves).
-3. **Julgar**: verificação estrita das evidências de console, rede e suíte de testes adequada ao projeto antes de qualquer veredito.
-4. **Reportar**: correções rastreadas linha por linha e testes de não regressão adicionados conforme a stack do projeto.
+1. **Entender**: identifica o motor, a linguagem e as ferramentas de teste do projeto e mapeia os riscos
+2. **Atacar**: de 1 a 6 agentes testam o que já existe, as novidades e os pontos fracos, com os comandos do projeto
+3. **Julgar**: um novo agente refaz a auditoria; sem prova de execução, nada é aprovado
+4. **Relatar**: um relatório claro e uma memória de bugs para a próxima vez
 
-[Documentação](https://github.com/Paria-hub/qa-red-team-agent) · [Código-fonte](https://github.com/Paria-hub/qa-red-team-agent)
+**Pensado para se adaptar ao seu projeto:** TypeScript, Python, C#, Rust, Go, Java, Unity, Godot, etc.
 
----
+Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA. Nada começa sem autorização humana.
 
-### Como eu trabalho
+[**Documentação**](https://github.com/Paria-hub/qa-red-team-agent) · [Código-fonte](https://github.com/Paria-hub/qa-red-team-agent)
 
-- **Prova pela execução.** Nenhuma feature é validada sem build estrito, suíte de testes automatizados adaptada à linguagem do projeto (type-checking, testes unitários, simulações) e verificação real no navegador (`0` erros de console, `0` 404).
-- **Zero confiança no cliente.** Nenhum segredo ou privilégio no navegador: contas, telemetria e permissões (`is_admin`) são verificados no **PostgreSQL** via **Row Level Security (RLS)** e funções **`RPC SECURITY DEFINER`** (`SET search_path = public`).
-- **Motor desacoplado e resiliente.** Lógica de negócio pura separada da UI React (`worldSim`, `integrityEngine`, `socialFeedEngine`, `saveManager`) com saves atômicos com rollback e sanitização estrita contra corrupção do `localStorage`.
-- **A IA propõe, eu valido.** Desenvolvimento assistido por IA apoiado por **auditorias QA Red-Team** (detecção de exploits de economia, spam, contornos com `F5`, homóglifos) antes de cada merge na `main` e deploy no **GitHub Pages**.
+## Como eu trabalho
 
----
+- **A prova primeiro.** Um teste sem registro de execução não conta.
+- **Nada sensível no cliente.** As permissões são verificadas pelo banco de dados.
+- **A IA propõe, eu decido.** Revisão de código e testes antes de cada publicação.
 
-### Habilidades
+## Competências
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,vitest,js,supabase,postgres,git,html,css&theme=dark" alt="Stack técnica" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+</picture>
 
----
+## Contato
 
-### Estatísticas
+Uma ideia, um bug ou uma pergunta? Fale comigo no Discord: `paria1608`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paria-hub&show_icons=true&theme=github_dark&bg_color=0d1117&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&layout=compact&langs_count=6&theme=github_dark&bg_color=0d1117&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Paria-hub&theme=github-dark-blue&background=0d1117&hide_border=true&ring=f0f6fc&fire=e59b2c&currStreakLabel=e59b2c" alt="GitHub Streak" />
-</p>
-
----
-
-### Contato
-
-Uma ideia, um bug ou uma dúvida: me mande mensagem no Discord, `paria1608`
-
-<img src="./header_bottom.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fin-dark.svg">
+  <img src="./assets/fin-light.svg" width="100%" alt="">
+</picture>
