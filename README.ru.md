@@ -5,7 +5,11 @@
 
 [English](https://github.com/Paria-hub) · [Français](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.fr.md) · [Español](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.es.md) · [Português](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.pt.md) · [Deutsch](https://github.com/Paria-hub/Paria-hub/blob/HEAD/README.de.md) · **Русский**
 
-Создаю веб-игры и инструменты для QA на TypeScript и с помощью ИИ.
+### 👋 Привет, меня зовут **Paria**
+
+**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+
+🎮 Я проектирую, тестирую и разворачиваю **киберспортивные симуляторы** и **типизированные веб-приложения**, в которые можно играть прямо в браузере — чистые, безопасные и проверенные **автоматизированным QA Red-Team аудитом**.
 
 ## CS2 Life Sim
 
