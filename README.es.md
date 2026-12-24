@@ -63,6 +63,13 @@ Markdown y JavaScript, sin dependencias, compatible con cualquier modelo de IA. 
   <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
 </picture>
 
+## Lenguajes más usados
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;hide_title=true&amp;disable_animations=true&amp;card_width=440&amp;bg_color=00000000&amp;text_color=f0f6fc">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;hide_title=true&amp;disable_animations=true&amp;card_width=440&amp;bg_color=00000000&amp;text_color=1f2328" alt="Lenguajes más usados (%)">
+</picture>
+
 ## Contacto
 
 ¿Una idea, un error o una pregunta? Escríbeme por Discord: `paria1608`
