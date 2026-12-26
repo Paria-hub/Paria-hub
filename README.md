@@ -21,14 +21,14 @@
 
 **A Counter-Strike pro career, from 2013 to 2027, playable in the browser.**
 
-**480** historical rosters · **15** eras · **5** languages · **63** automated tests
+**480** historical rosters · **8** starting eras · **6** languages · automated tests (CI)
 
 - **A world that moves without you**: rankings, transfers and Majors carry on season after season
 - **A full career**: from local LANs to Tier 1, with academies, rivalries and betrayals
 - **Betting and Pick'Em**: dynamic odds and three Major formats
 - **A proper season finale**: an HLTV Awards gala and a trophy cabinet
 
-Strict TypeScript, React and Supabase. Game rules are kept apart from the interface, permissions are checked on the server, and 63 automated tests cover the project.
+Strict TypeScript, React and Supabase. Game rules are kept apart from the interface, permissions are checked on the server, and automated tests cover the project.
 
 **Coming next**: a real Coach mode, autographed stickers and post-match interviews.
 
