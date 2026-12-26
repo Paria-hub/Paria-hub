@@ -54,12 +54,12 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 [**Documentation**](https://github.com/Paria-hub/qa-red-team-agent) · [Source code](https://github.com/Paria-hub/qa-red-team-agent)
 
-## PromptSmith
+## Promptcade
 
-<a href="https://github.com/Paria-hub/promptsmith">
+<a href="https://github.com/Paria-hub/promptcade">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg">
-  <img src="./assets/prompt-light.svg" width="100%" alt="PromptSmith">
+  <img src="./assets/prompt-light.svg" width="100%" alt="Promptcade">
 </picture>
 </a>
 
@@ -74,7 +74,7 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 2,900+ explained keywords and 250+ free resources with their licenses. Written in French, first version, still to be field-tested.
 
-[**Documentation**](https://github.com/Paria-hub/promptsmith) · [Source code](https://github.com/Paria-hub/promptsmith)
+[**Documentation**](https://github.com/Paria-hub/promptcade) · [Source code](https://github.com/Paria-hub/promptcade)
 
 ## How I work
 
