@@ -74,7 +74,7 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 **Covers:** Unity, Unreal, Blender, Roblox, Godot and the web
 
-2,900+ explained keywords and 250+ free resources with their licenses. Written in French, first version, still to be field-tested.
+2,900+ English keywords, explained in French or English (you choose), and 250+ free resources with their licenses. First version, still to be field-tested.
 
 [**Documentation**](https://github.com/Paria-hub/promptcade) · [Source code](https://github.com/Paria-hub/promptcade)
 

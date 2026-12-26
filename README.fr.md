@@ -74,7 +74,7 @@ Markdown et JavaScript, sans dépendance, compatible avec tout modèle d'IA. Rie
 
 **Couvre :** Unity, Unreal, Blender, Roblox, Godot et le web
 
-Plus de 2 900 mots-clés expliqués et 250 ressources gratuites avec leur licence. Première version, encore à éprouver.
+Plus de 2 900 mots-clés en anglais, expliqués en français ou en anglais (au choix), et 250 ressources gratuites avec leur licence. Première version, encore à éprouver.
 
 [**Documentation**](https://github.com/Paria-hub/promptcade/blob/HEAD/README.fr.md) · [Code source](https://github.com/Paria-hub/promptcade)
 
