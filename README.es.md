@@ -21,14 +21,14 @@
 
 **Una carrera de jugador profesional de Counter-Strike, de 2013 a 2027, jugable en el navegador.**
 
-**480** plantillas históricas · **15** épocas · **5** idiomas · **63** pruebas automatizadas
+**480** plantillas históricas · **8** eras de inicio · **6** idiomas · pruebas automatizadas (CI)
 
 - **Un mundo que avanza sin ti**: clasificación, fichajes y Majors siguen temporada tras temporada
 - **Una carrera completa**: de las LAN locales al Tier 1, con academias, rivalidades y traiciones
 - **Apuestas y Pick'Em**: cuotas dinámicas y tres formatos de Major
 - **Un final de temporada con gala**: los HLTV Awards y una vitrina de trofeos
 
-TypeScript estricto, React y Supabase. Las reglas del juego están separadas de la interfaz, los permisos se verifican en el servidor y 63 pruebas automatizadas cubren el proyecto.
+TypeScript estricto, React y Supabase. Las reglas del juego están separadas de la interfaz, los permisos se verifican en el servidor y pruebas automatizadas cubren el proyecto.
 
 **Próximamente**: un verdadero modo Coach, stickers autografiados y entrevistas tras los partidos.
 
