@@ -21,14 +21,14 @@
 
 **Une carrière de joueur pro Counter-Strike, de 2013 à 2027, jouable dans le navigateur.**
 
-**480** effectifs historiques · **15** époques · **5** langues · **63** tests automatisés
+**480** effectifs historiques · **8** ères de départ · **6** langues · tests automatisés (CI)
 
 - **Un monde qui vit sans toi** : classement, transferts et Majors avancent saison après saison
 - **Une carrière complète** : des LAN locales au Tier 1, avec académies, rivalités et trahisons
 - **Paris et Pick'Em** : des cotes dynamiques et trois formats de Major
 - **Une fin de saison en scène** : gala des HLTV Awards et vitrine à trophées
 
-TypeScript strict, React et Supabase. Les règles du jeu sont séparées de l'interface, les droits sont vérifiés côté serveur et 63 tests automatisés couvrent le projet.
+TypeScript strict, React et Supabase. Les règles du jeu sont séparées de l'interface, les droits sont vérifiés côté serveur et des tests automatisés couvrent le projet.
 
 **Prochaine étape** : un vrai mode Coach, des stickers autographiés et des interviews d'après-match.
 
