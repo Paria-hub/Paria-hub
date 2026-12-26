@@ -11,6 +11,8 @@
 
 🎮 Eu projeto, testo e implanto **simuladores de esports** e **aplicações web tipadas** jogáveis diretamente no navegador — limpas, seguras e verificadas por **auditorias QA Red-Team automatizadas**.
 
+🕹️ Novo: **[Promptcade](https://github.com/Paria-hub/promptcade)**, um **agente de IA** que transforma uma ideia simples de jogo em um prompt técnico preciso para Unity, Unreal, Blender, Roblox, Godot e a web.
+
 ## CS2 Life Sim
 
 <p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=pt">
