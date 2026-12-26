@@ -54,12 +54,12 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 
 [**Documentação**](https://github.com/Paria-hub/qa-red-team-agent) · [Código-fonte](https://github.com/Paria-hub/qa-red-team-agent)
 
-## PromptSmith
+## Promptcade
 
-<a href="https://github.com/Paria-hub/promptsmith">
+<a href="https://github.com/Paria-hub/promptcade">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg">
-  <img src="./assets/prompt-light.svg" width="100%" alt="PromptSmith">
+  <img src="./assets/prompt-light.svg" width="100%" alt="Promptcade">
 </picture>
 </a>
 
@@ -74,7 +74,7 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 
 Mais de 2.900 palavras-chave explicadas e 250 recursos gratuitos com suas licenças. Escrito em francês, primeira versão, ainda a ser testada a fundo.
 
-[**Documentação**](https://github.com/Paria-hub/promptsmith) · [Código-fonte](https://github.com/Paria-hub/promptsmith)
+[**Documentação**](https://github.com/Paria-hub/promptcade) · [Código-fonte](https://github.com/Paria-hub/promptcade)
 
 ## Como eu trabalho
 

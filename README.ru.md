@@ -54,12 +54,12 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 [**Документация**](https://github.com/Paria-hub/qa-red-team-agent) · [Исходный код](https://github.com/Paria-hub/qa-red-team-agent)
 
-## PromptSmith
+## Promptcade
 
-<a href="https://github.com/Paria-hub/promptsmith">
+<a href="https://github.com/Paria-hub/promptcade">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg">
-  <img src="./assets/prompt-light.svg" width="100%" alt="PromptSmith">
+  <img src="./assets/prompt-light.svg" width="100%" alt="Promptcade">
 </picture>
 </a>
 
@@ -74,7 +74,7 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 Более 2900 ключевых слов с пояснениями и 250 бесплатных ресурсов с указанием лицензий. Написан на французском, первая версия, ещё не проверена на практике.
 
-[**Документация**](https://github.com/Paria-hub/promptsmith) · [Исходный код](https://github.com/Paria-hub/promptsmith)
+[**Документация**](https://github.com/Paria-hub/promptcade) · [Исходный код](https://github.com/Paria-hub/promptcade)
 
 ## Как я работаю
 

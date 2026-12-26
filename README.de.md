@@ -54,12 +54,12 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 
 [**Dokumentation**](https://github.com/Paria-hub/qa-red-team-agent/blob/HEAD/docs/de/README.md) · [Quellcode](https://github.com/Paria-hub/qa-red-team-agent)
 
-## PromptSmith
+## Promptcade
 
-<a href="https://github.com/Paria-hub/promptsmith">
+<a href="https://github.com/Paria-hub/promptcade">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg">
-  <img src="./assets/prompt-light.svg" width="100%" alt="PromptSmith">
+  <img src="./assets/prompt-light.svg" width="100%" alt="Promptcade">
 </picture>
 </a>
 
@@ -74,7 +74,7 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 
 Über 2.900 erklärte Begriffe und 250 kostenlose Ressourcen mit Lizenzangabe. Auf Französisch verfasst, erste Version, noch nicht praxiserprobt.
 
-[**Dokumentation**](https://github.com/Paria-hub/promptsmith) · [Quellcode](https://github.com/Paria-hub/promptsmith)
+[**Dokumentation**](https://github.com/Paria-hub/promptcade) · [Quellcode](https://github.com/Paria-hub/promptcade)
 
 ## Wie ich arbeite
 
