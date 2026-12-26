@@ -7,7 +7,7 @@
 
 ### 👋 Привет, меня зовут **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Я проектирую, тестирую и разворачиваю **киберспортивные симуляторы** и **типизированные веб-приложения**, в которые можно играть прямо в браузере — чистые, безопасные и проверенные **автоматизированным QA Red-Team аудитом**.
 
