@@ -11,6 +11,8 @@
 
 🎮 Ich entwerfe, teste und veröffentliche **E-Sport-Simulatoren** &amp; **typisierte Webanwendungen**, die direkt im Browser spielbar sind — sauber, sicher und geprüft durch **automatisierte QA-Red-Team-Audits**.
 
+🕹️ Neu: **[Promptcade](https://github.com/Paria-hub/promptcade)**, ein **KI-Agent**, der eine einfache Spielidee in einen präzisen technischen Prompt für Unity, Unreal, Blender, Roblox, Godot und das Web verwandelt.
+
 ## CS2 Life Sim
 
 <p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=en">
