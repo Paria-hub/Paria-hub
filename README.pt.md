@@ -54,6 +54,28 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 
 [**Documentação**](https://github.com/Paria-hub/qa-red-team-agent) · [Código-fonte](https://github.com/Paria-hub/qa-red-team-agent)
 
+## PromptSmith
+
+<a href="https://github.com/Paria-hub/promptsmith">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg">
+  <img src="./assets/prompt-light.svg" width="100%" alt="PromptSmith">
+</picture>
+</a>
+
+**Um agente que transforma uma ideia simples de jogo em um prompt técnico preciso.**
+
+1. **Entender**: você descreve a ideia com palavras simples e ele encontra os termos profissionais
+2. **Escolher**: mantém só as palavras-chave adequadas ao motor, ao estilo e a um dos 5 níveis de detalhe
+3. **Escrever**: um prompt pronto para copiar, com valores e critérios para verificar o resultado
+4. **Acompanhar**: uma memória por projeto e um registro escrito do que você aprova
+
+**Compatível com:** Unity, Unreal, Blender, Roblox, Godot e a web
+
+Mais de 2.900 palavras-chave explicadas e 250 recursos gratuitos com suas licenças. Escrito em francês, primeira versão, ainda a ser testada a fundo.
+
+[**Documentação**](https://github.com/Paria-hub/promptsmith) · [Código-fonte](https://github.com/Paria-hub/promptsmith)
+
 ## Como eu trabalho
 
 - **A prova primeiro.** Um teste sem registro de execução não conta.
