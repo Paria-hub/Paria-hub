@@ -69,23 +69,10 @@ Markdown et JavaScript, sans dépendance, compatible avec tout modèle d'IA. Rie
 
 ## Statistiques
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Paria-hub&amp;show_icons=true&amp;text_bold=false&amp;bg_color=0d1117&amp;title_color=e59b2c&amp;icon_color=e59b2c&amp;text_color=f0f6fc&amp;ring_color=e59b2c&amp;border_color=3d444d&amp;disable_animations=true&amp;locale=fr">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paria-hub&amp;show_icons=true&amp;text_bold=false&amp;bg_color=ffffff&amp;title_color=9a5b00&amp;icon_color=9a5b00&amp;text_color=1f2328&amp;ring_color=9a5b00&amp;border_color=d1d9e0&amp;disable_animations=true&amp;locale=fr" alt="Statistiques">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&amp;layout=compact&amp;langs_count=6&amp;bg_color=0d1117&amp;title_color=e59b2c&amp;icon_color=e59b2c&amp;text_color=f0f6fc&amp;ring_color=e59b2c&amp;border_color=3d444d&amp;disable_animations=true&amp;locale=fr">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paria-hub&amp;layout=compact&amp;langs_count=6&amp;bg_color=ffffff&amp;title_color=9a5b00&amp;icon_color=9a5b00&amp;text_color=1f2328&amp;ring_color=9a5b00&amp;border_color=d1d9e0&amp;disable_animations=true&amp;locale=fr" alt="Langages les plus utilisés (%)">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Paria-hub&amp;background=0d1117&amp;border=3d444d&amp;stroke=3d444d&amp;ring=e59b2c&amp;fire=e59b2c&amp;currStreakNum=f0f6fc&amp;sideNums=f0f6fc&amp;currStreakLabel=e59b2c&amp;sideLabels=f0f6fc&amp;dates=9198a1&amp;disable_animations=true&amp;locale=fr">
-    <img src="https://streak-stats.demolab.com?user=Paria-hub&amp;background=ffffff&amp;border=d1d9e0&amp;stroke=d1d9e0&amp;ring=9a5b00&amp;fire=9a5b00&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;currStreakLabel=9a5b00&amp;sideLabels=1f2328&amp;dates=59636e&amp;disable_animations=true&amp;locale=fr" alt="GitHub streak">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
+  <img src="./assets/langs-light.svg" width="100%" alt="Langages les plus utilisés (%)">
+</picture>
 
 ## Contact
 
