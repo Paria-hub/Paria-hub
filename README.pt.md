@@ -69,10 +69,12 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 
 ## Estatísticas
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
-  <img src="./assets/langs-light.svg" width="100%" alt="Linguagens mais usadas (%)">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-pt-dark.svg">
+    <img height="165" src="./assets/langs-pt-light.svg" alt="Linguagens mais usadas (%)">
+  </picture>
+</p>
 
 ## Contato
 

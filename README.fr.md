@@ -69,10 +69,12 @@ Markdown et JavaScript, sans dépendance, compatible avec tout modèle d'IA. Rie
 
 ## Statistiques
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
-  <img src="./assets/langs-light.svg" width="100%" alt="Langages les plus utilisés (%)">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-fr-dark.svg">
+    <img height="165" src="./assets/langs-fr-light.svg" alt="Langages les plus utilisés (%)">
+  </picture>
+</p>
 
 ## Contact
 

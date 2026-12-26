@@ -1,11 +1,19 @@
-// Draws the language card (assets/langs-*.svg) from the GitHub API. No dependencies.
+// Draws the language cards (assets/langs-<lang>-<theme>.svg) from the GitHub API. No dependencies.
 import { writeFile } from 'node:fs/promises';
 
 const USER = 'Paria-hub';
 const MAX = 6;
 const THEMES = {
-  dark: { text: '#f0f6fc', outline: '#3d444d' },
-  light: { text: '#1f2328', outline: '#d1d9e0' },
+  dark: { bg: '#0d1117', border: '#3d444d', title: '#e59b2c', text: '#f0f6fc' },
+  light: { bg: '#ffffff', border: '#d1d9e0', title: '#9a5b00', text: '#1f2328' },
+};
+const TITLES = {
+  en: 'Most Used Languages',
+  fr: 'Langages les plus utilisés',
+  es: 'Lenguajes más usados',
+  pt: 'Linguagens mais usadas',
+  de: 'Meistgenutzte Sprachen',
+  ru: 'Самые используемые языки',
 };
 // GitHub's own language colors.
 const COLORS = {
@@ -38,35 +46,38 @@ const langs = Object.entries(totals)
   .sort((a, b) => b[1] - a[1])
   .slice(0, MAX)
   .map(([name, bytes]) => ({ name, share: bytes / sum }));
-const pct = (share) => (share < 0.001 ? '<0.1%' : `${(share * 100).toFixed(1)}%`);
+const pct = (share) => `${(share * 100).toFixed(2)}%`;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 // Tiny shares keep a visible sliver; the largest segment absorbs the difference.
-const WIDTH = 1192;
-const GAP = 0;
-const widths = langs.map((l) => Math.max(8, l.share * WIDTH));
-widths[0] = WIDTH - GAP * (langs.length - 1) - widths.slice(1).reduce((a, b) => a + b, 0);
+const WIDTH = 250;
+const widths = langs.map((l) => Math.max(2, l.share * WIDTH));
+widths[0] = WIDTH - widths.slice(1).reduce((a, b) => a + b, 0);
 
+let x = 25;
+const bar = langs.map((l, i) => {
+  const rect = `<rect x="${x.toFixed(2)}" y="55" width="${widths[i].toFixed(2)}" height="8" fill="${color(l.name)}"/>`;
+  x += widths[i];
+  return rect;
+}).join('');
+const legend = langs.map((l, i) => {
+  const lx = 25 + Math.floor(i / 3) * 150;
+  const ly = 86 + (i % 3) * 25;
+  return `<circle cx="${lx + 5}" cy="${ly}" r="5" fill="${color(l.name)}"/><text x="${lx + 15}" y="${ly + 4}">${esc(l.name)} ${pct(l.share)}</text>`;
+}).join('');
 const label = esc(langs.map((l) => `${l.name} ${pct(l.share)}`).join(', '));
-for (const [theme, t] of Object.entries(THEMES)) {
-  let x = 4;
-  const bar = widths.map((w, i) => {
-    const rect = `<rect x="${x.toFixed(1)}" y="8" width="${w.toFixed(1)}" height="20" fill="${color(langs[i].name)}"/>`;
-    x += w + GAP;
-    return rect;
-  }).join('');
-  const legend = langs.map((l, i) => {
-    const lx = 4 + (i % 3) * 400;
-    const ly = 82 + Math.floor(i / 3) * 52;
-    return `<circle cx="${lx + 10}" cy="${ly - 9}" r="10" fill="${color(l.name)}" stroke="${t.outline}"/>`
-      + `<text x="${lx + 34}" y="${ly}" fill="${t.text}">${esc(l.name)}`
-      + `<tspan dx="10">${esc(pct(l.share))}</tspan></text>`;
-  }).join('');
-  const height = 104 + (Math.ceil(langs.length / 3) - 1) * 52;
-  await writeFile(
-    new URL(`../assets/langs-${theme}.svg`, import.meta.url),
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 ${height}" role="img" aria-label="${label}">`
-    + `<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="26"><clipPath id="r"><rect x="4" y="8" width="${WIDTH}" height="20" rx="10"/></clipPath><g clip-path="url(#r)">${bar}</g>${legend}</g></svg>\n`,
-  );
+
+for (const [lang, title] of Object.entries(TITLES)) {
+  for (const [theme, t] of Object.entries(THEMES)) {
+    await writeFile(
+      new URL(`../assets/langs-${lang}-${theme}.svg`, import.meta.url),
+      `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="${title}: ${label}">`
+      + `<rect x="0.5" y="0.5" width="299" height="164" rx="4.5" fill="${t.bg}" stroke="${t.border}"/>`
+      + `<g font-family="'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif">`
+      + `<text x="25" y="35" font-size="18" font-weight="600" fill="${t.title}">${title}</text>`
+      + `<clipPath id="r"><rect x="25" y="55" width="${WIDTH}" height="8" rx="4"/></clipPath><g clip-path="url(#r)">${bar}</g>`
+      + `<g font-size="11" fill="${t.text}">${legend}</g></g></svg>\n`,
+    );
+  }
 }
 console.log(label);

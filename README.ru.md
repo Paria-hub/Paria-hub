@@ -69,10 +69,12 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 ## Статистика
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
-  <img src="./assets/langs-light.svg" width="100%" alt="Самые используемые языки (%)">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-ru-dark.svg">
+    <img height="165" src="./assets/langs-ru-light.svg" alt="Самые используемые языки (%)">
+  </picture>
+</p>
 
 ## Контакты
 

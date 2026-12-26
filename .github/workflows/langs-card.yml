@@ -19,7 +19,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if the card changed
         run: |
-          git add assets/langs-dark.svg assets/langs-light.svg
+          git add assets
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
