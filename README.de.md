@@ -74,7 +74,7 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 
 **Geeignet für:** Unity, Unreal, Blender, Roblox, Godot und das Web
 
-Über 2.900 erklärte Begriffe und 250 kostenlose Ressourcen mit Lizenzangabe. Auf Französisch verfasst, erste Version, noch nicht praxiserprobt.
+Über 2.900 englische Begriffe, wahlweise auf Französisch oder Englisch erklärt, und 250 kostenlose Ressourcen mit Lizenzangabe. Erste Version, noch nicht praxiserprobt.
 
 [**Dokumentation**](https://github.com/Paria-hub/promptcade) · [Quellcode](https://github.com/Paria-hub/promptcade)
 

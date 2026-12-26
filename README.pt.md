@@ -74,7 +74,7 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 
 **Compatível com:** Unity, Unreal, Blender, Roblox, Godot e a web
 
-Mais de 2.900 palavras-chave explicadas e 250 recursos gratuitos com suas licenças. Escrito em francês, primeira versão, ainda a ser testada a fundo.
+Mais de 2.900 palavras-chave em inglês, explicadas em francês ou inglês (à escolha), e 250 recursos gratuitos com suas licenças. Primeira versão, ainda a ser testada a fundo.
 
 [**Documentação**](https://github.com/Paria-hub/promptcade) · [Código-fonte](https://github.com/Paria-hub/promptcade)
 
