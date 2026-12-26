@@ -21,18 +21,18 @@
 
 **Eine Karriere als Counter-Strike-Profi, von 2013 bis 2027, direkt im Browser spielbar.**
 
-**480** historische Kader · **15** Epochen · **5** Sprachen · **63** automatisierte Tests
+**480** historische Kader · **8** Start-Epochen · **6** Sprachen · automatisierte Tests (CI)
 
 - **Eine Welt, die ohne dich weiterläuft**: Rangliste, Transfers und Majors gehen Saison für Saison weiter
 - **Eine ganze Karriere**: von lokalen LANs bis Tier 1, mit Akademien, Rivalitäten und Verrat
 - **Wetten und Pick'Em**: dynamische Quoten und drei Major-Formate
 - **Ein Saisonfinale mit Gala**: HLTV Awards und Trophäenvitrine
 
-Striktes TypeScript, React und Supabase. Die Spielregeln sind von der Oberfläche getrennt, Rechte werden auf dem Server geprüft und 63 automatisierte Tests decken das Projekt ab.
+Striktes TypeScript, React und Supabase. Die Spielregeln sind von der Oberfläche getrennt, Rechte werden auf dem Server geprüft und automatisierte Tests decken das Projekt ab.
 
 **Als Nächstes**: ein echter Coach-Modus, signierte Sticker und Interviews nach dem Spiel.
 
-[**Spielen**](https://paria-hub.github.io/cs2-life-sim/?lang=en) · [Quellcode](https://github.com/Paria-hub/cs2-life-sim)
+[**Spielen**](https://paria-hub.github.io/cs2-life-sim/?lang=de) · [Quellcode](https://github.com/Paria-hub/cs2-life-sim)
 
 ## QA Red Team Agent
 
