@@ -7,7 +7,7 @@
 
 ### 👋 Salut, je m'appelle **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Je conçois, teste et déploie des **simulateurs esport** &amp; **applications web typées** jouables directement dans le navigateur — propres, sécurisées et vérifiées par **QA Red-Team automatisée**.
 
@@ -71,6 +71,9 @@ Markdown et JavaScript, sans dépendance, compatible avec tout modèle d'IA. Rie
 2. **Choisir** : il garde seulement les mots-clés adaptés au moteur, au style et à l'un des 5 niveaux de détail
 3. **Écrire** : un prompt prêt à copier, avec des valeurs et des critères pour vérifier le résultat
 4. **Suivre** : une mémoire par projet, et une trace écrite de ce que tu valides
+5. **Structurer** : un guide de code propre et d'architecture, pour que d'autres développeurs puissent lire, comprendre et rejoindre le projet
+
+**Nouveau :** la commande `/promptcade architecture` évalue un projet sur quatre niveaux, de partageable à studio. Elle couvre les headers C++, les dossiers, la documentation et le Makefile, avec des modèles prêts à remplir.
 
 **Couvre :** Unity, Unreal, Blender, Roblox, Godot et le web
 
@@ -88,7 +91,7 @@ Plus de 2 900 mots-clés en anglais, expliqués en français ou en anglais (au c
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Statistiques

@@ -7,7 +7,7 @@
 
 ### 👋 Hi, I'm **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 I design, test, and ship **esports simulators** &amp; **typed web applications** playable directly in the browser — clean, secure, and verified by **automated QA Red-Team audits**.
 
@@ -71,6 +71,9 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 2. **Choose**: it keeps only the keywords that fit the engine, the style and one of 5 levels of detail
 3. **Write**: a prompt ready to copy, with values and criteria to check the result
 4. **Follow up**: a memory for each project, and a written record of what you approve
+5. **Structure**: a guide to clean code and architecture, so that other developers can read, understand and join the project
+
+**New:** the `/promptcade architecture` command checks a project in four levels, from shareable to studio. It covers C++ headers, folders, documentation and the Makefile, with ready-to-fill templates.
 
 **Covers:** Unity, Unreal, Blender, Roblox, Godot and the web
 
@@ -88,7 +91,7 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Stats

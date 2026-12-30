@@ -7,7 +7,7 @@
 
 ### 👋 Olá, eu me chamo **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Eu projeto, testo e implanto **simuladores de esports** e **aplicações web tipadas** jogáveis diretamente no navegador — limpas, seguras e verificadas por **auditorias QA Red-Team automatizadas**.
 
@@ -71,6 +71,9 @@ Markdown e JavaScript, sem dependências, compatível com qualquer modelo de IA.
 2. **Escolher**: mantém só as palavras-chave adequadas ao motor, ao estilo e a um dos 5 níveis de detalhe
 3. **Escrever**: um prompt pronto para copiar, com valores e critérios para verificar o resultado
 4. **Acompanhar**: uma memória por projeto e um registro escrito do que você aprova
+5. **Estruturar**: um guia de código limpo e arquitetura, para que outros desenvolvedores possam ler, entender e entrar no projeto
+
+**Novo:** o comando `/promptcade architecture` avalia um projeto em quatro níveis, de compartilhável a estúdio. Ele cobre os headers C++, as pastas, a documentação e o Makefile, com modelos prontos para preencher.
 
 **Compatível com:** Unity, Unreal, Blender, Roblox, Godot e a web
 
@@ -88,7 +91,7 @@ Mais de 2.900 palavras-chave em inglês, explicadas em francês ou inglês (à e
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Estatísticas

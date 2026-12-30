@@ -7,7 +7,7 @@
 
 ### 👋 Hola, me llamo **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Diseño, pruebo y despliego **simuladores de esports** y **aplicaciones web tipadas** jugables directamente en el navegador — limpias, seguras y verificadas mediante **auditorías QA Red-Team automatizadas**.
 
@@ -71,6 +71,9 @@ Markdown y JavaScript, sin dependencias, compatible con cualquier modelo de IA. 
 2. **Elegir**: conserva solo las palabras clave adecuadas al motor, al estilo y a uno de los 5 niveles de detalle
 3. **Escribir**: un prompt listo para copiar, con valores y criterios para comprobar el resultado
 4. **Seguir**: una memoria por proyecto y un registro escrito de lo que apruebas
+5. **Estructurar**: una guía de código limpio y arquitectura, para que otros desarrolladores puedan leer, entender y unirse al proyecto
+
+**Nuevo:** el comando `/promptcade architecture` evalúa un proyecto en cuatro niveles, de compartible a estudio. Abarca los headers de C++, las carpetas, la documentación y el Makefile, con plantillas listas para rellenar.
 
 **Compatible con:** Unity, Unreal, Blender, Roblox, Godot y la web
 
@@ -88,7 +91,7 @@ Más de 2900 palabras clave en inglés, explicadas en francés o en inglés (a e
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Estadísticas

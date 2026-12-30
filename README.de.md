@@ -7,7 +7,7 @@
 
 ### 👋 Hallo, ich bin **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Ich entwerfe, teste und veröffentliche **E-Sport-Simulatoren** &amp; **typisierte Webanwendungen**, die direkt im Browser spielbar sind — sauber, sicher und geprüft durch **automatisierte QA-Red-Team-Audits**.
 
@@ -71,6 +71,9 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 2. **Auswählen**: Er behält nur die Begriffe, die zu Engine, Stil und einer von 5 Detailstufen passen
 3. **Schreiben**: ein Prompt zum Kopieren, mit Werten und Kriterien zur Prüfung des Ergebnisses
 4. **Begleiten**: ein Gedächtnis pro Projekt und ein schriftliches Protokoll deiner Freigaben
+5. **Strukturieren**: ein Leitfaden für sauberen Code und Architektur, damit andere Entwickler das Projekt lesen, verstehen und mitarbeiten können
+
+**Neu:** Der Befehl `/promptcade architecture` bewertet ein Projekt in vier Stufen, von teilbar bis Studio. Er umfasst C++-Header, Ordner, Dokumentation und Makefile, mit Vorlagen zum Ausfüllen.
 
 **Geeignet für:** Unity, Unreal, Blender, Roblox, Godot und das Web
 
@@ -88,7 +91,7 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Statistiken

@@ -7,7 +7,7 @@
 
 ### 👋 Привет, меня зовут **Paria**
 
-**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / PowerShell / Markdown** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
+**AI-Assisted Software Engineer** • **TypeScript / JavaScript / HTML / CSS / PLpgSQL / C++ / C# / Python / PowerShell / Markdown** • **Unreal Engine 5 / Unity / Blender** • **React 18 / Vite 6** • **Supabase (PostgreSQL + RLS)**
 
 🎮 Я проектирую, тестирую и разворачиваю **киберспортивные симуляторы** и **типизированные веб-приложения**, в которые можно играть прямо в браузере — чистые, безопасные и проверенные **автоматизированным QA Red-Team аудитом**.
 
@@ -71,6 +71,9 @@ Markdown и JavaScript, без зависимостей, работает с л�
 2. **Выбрать**: он оставляет только ключевые слова, подходящие движку, стилю и одному из 5 уровней детализации
 3. **Написать**: готовый промпт со значениями и критериями для проверки результата
 4. **Сопровождать**: память для каждого проекта и письменная история того, что вы одобрили
+5. **Структурировать**: руководство по чистому коду и архитектуре, чтобы другие разработчики могли читать, понимать проект и присоединиться к нему
+
+**Новое:** команда `/promptcade architecture` оценивает проект по четырём уровням, от готового к передаче до студийного. Она охватывает заголовочные файлы C++, папки, документацию и Makefile и включает готовые шаблоны.
 
 **Подходит для:** Unity, Unreal, Blender, Roblox, Godot и веб
 
@@ -88,7 +91,7 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Vite, Vitest, Node.js, Supabase, PostgreSQL, GitHub Actions, Git, HTML, CSS, JavaScript, C++, C#, Python, PowerShell, Unreal Engine, Unity, Blender, Roblox">
 </picture>
 
 ## Статистика
