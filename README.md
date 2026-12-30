@@ -73,7 +73,7 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 4. **Follow up**: a memory for each project, and a written record of what you approve
 5. **Structure**: a guide to clean code and architecture, so that other developers can read, understand and join the project
 
-**New:** the `/promptcade architecture` command checks a project in four levels, from shareable to studio. It covers C++ headers, folders, documentation and the Makefile, with ready-to-fill templates.
+**New:** the `/promptcade architecture` command checks a project in four levels, from shareable to studio. It covers C++ headers, folders, documentation and the Makefile, with ready-to-fill templates. For now it is made for Unreal Engine and C++; the other engines will come in future updates.
 
 **Covers:** Unity, Unreal, Blender, Roblox, Godot and the web
 

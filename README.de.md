@@ -73,7 +73,7 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 4. **Begleiten**: ein Gedächtnis pro Projekt und ein schriftliches Protokoll deiner Freigaben
 5. **Strukturieren**: ein Leitfaden für sauberen Code und Architektur, damit andere Entwickler das Projekt lesen, verstehen und mitarbeiten können
 
-**Neu:** Der Befehl `/promptcade architecture` bewertet ein Projekt in vier Stufen, von teilbar bis Studio. Er umfasst C++-Header, Ordner, Dokumentation und Makefile, mit Vorlagen zum Ausfüllen.
+**Neu:** Der Befehl `/promptcade architecture` bewertet ein Projekt in vier Stufen, von teilbar bis Studio. Er umfasst C++-Header, Ordner, Dokumentation und Makefile, mit Vorlagen zum Ausfüllen. Derzeit ist er für Unreal Engine und C++ gedacht; die anderen Engines folgen in künftigen Updates.
 
 **Geeignet für:** Unity, Unreal, Blender, Roblox, Godot und das Web
 

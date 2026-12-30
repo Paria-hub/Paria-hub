@@ -73,7 +73,7 @@ Markdown y JavaScript, sin dependencias, compatible con cualquier modelo de IA. 
 4. **Seguir**: una memoria por proyecto y un registro escrito de lo que apruebas
 5. **Estructurar**: una guía de código limpio y arquitectura, para que otros desarrolladores puedan leer, entender y unirse al proyecto
 
-**Nuevo:** el comando `/promptcade architecture` evalúa un proyecto en cuatro niveles, de compartible a estudio. Abarca los headers de C++, las carpetas, la documentación y el Makefile, con plantillas listas para rellenar.
+**Nuevo:** el comando `/promptcade architecture` evalúa un proyecto en cuatro niveles, de compartible a estudio. Abarca los headers de C++, las carpetas, la documentación y el Makefile, con plantillas listas para rellenar. Por ahora está pensado para Unreal Engine y C++; los demás motores llegarán en próximas actualizaciones.
 
 **Compatible con:** Unity, Unreal, Blender, Roblox, Godot y la web
 
