@@ -99,7 +99,7 @@ Markdown und JavaScript, ohne Abhängigkeiten, mit jedem KI-Modell nutzbar. Nich
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-de-dark.svg">
-    <img height="165" src="./assets/langs-de-light.svg" alt="Meistgenutzte Sprachen (%)">
+    <img height="205" src="./assets/langs-de-light.svg" alt="Meistgenutzte Sprachen (%)">
   </picture>
 </p>
 

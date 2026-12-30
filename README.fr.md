@@ -99,7 +99,7 @@ Plus de 2 900 mots-clés en anglais, expliqués en français ou en anglais (au c
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-fr-dark.svg">
-    <img height="165" src="./assets/langs-fr-light.svg" alt="Langages les plus utilisés (%)">
+    <img height="205" src="./assets/langs-fr-light.svg" alt="Langages les plus utilisés (%)">
   </picture>
 </p>
 

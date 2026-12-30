@@ -99,7 +99,7 @@ Más de 2900 palabras clave en inglés, explicadas en francés o en inglés (a e
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-es-dark.svg">
-    <img height="165" src="./assets/langs-es-light.svg" alt="Lenguajes más usados (%)">
+    <img height="205" src="./assets/langs-es-light.svg" alt="Lenguajes más usados (%)">
   </picture>
 </p>
 

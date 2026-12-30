@@ -99,7 +99,7 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-en-dark.svg">
-    <img height="165" src="./assets/langs-en-light.svg" alt="Most used languages (%)">
+    <img height="205" src="./assets/langs-en-light.svg" alt="Most used languages (%)">
   </picture>
 </p>
 

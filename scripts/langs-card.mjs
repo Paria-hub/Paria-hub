@@ -1,8 +1,8 @@
 // Draws the language cards (assets/langs-<lang>-<theme>.svg) from the GitHub API. No dependencies.
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const USER = 'Paria-hub';
-const MAX = 6;
+const MAX = 8;
 const THEMES = {
   dark: { bg: '#0d1117', border: '#3d444d', title: '#e59b2c', text: '#f0f6fc' },
   light: { bg: '#ffffff', border: '#d1d9e0', title: '#9a5b00', text: '#1f2328' },
@@ -14,6 +14,14 @@ const TITLES = {
   pt: 'Linguagens mais usadas',
   de: 'Meistgenutzte Sprachen',
   ru: 'Самые используемые языки',
+};
+const NOTES = {
+  en: 'Public and private projects',
+  fr: 'Projets publics et privés',
+  es: 'Proyectos públicos y privados',
+  pt: 'Projetos públicos e privados',
+  de: 'Öffentliche und private Projekte',
+  ru: 'Публичные и приватные проекты',
 };
 // GitHub's own language colors.
 const COLORS = {
@@ -38,9 +46,12 @@ for (const repo of repos.filter((r) => !r.fork)) {
     totals[name] = (totals[name] ?? 0) + bytes;
   }
 }
+// Bytes of code in private projects, counted by hand: the API only sees public ones.
+const hidden = JSON.parse(await readFile(new URL('./private-langs.json', import.meta.url), 'utf8'));
+// Checked before the private ones are added: keep the current card when GitHub returns nothing.
+if (!Object.keys(totals).length) throw new Error('No language data returned');
+for (const [name, bytes] of Object.entries(hidden)) totals[name] = (totals[name] ?? 0) + bytes;
 const sum = Object.values(totals).reduce((a, b) => a + b, 0);
-// Keep the current card rather than publish an empty one.
-if (!sum) throw new Error('No language data returned');
 
 const langs = Object.entries(totals)
   .sort((a, b) => b[1] - a[1])
@@ -61,8 +72,8 @@ const bar = langs.map((l, i) => {
   return rect;
 }).join('');
 const legend = langs.map((l, i) => {
-  const lx = 25 + Math.floor(i / 3) * 150;
-  const ly = 86 + (i % 3) * 25;
+  const lx = 25 + Math.floor(i / 4) * 150;
+  const ly = 86 + (i % 4) * 25;
   return `<circle cx="${lx + 5}" cy="${ly}" r="5" fill="${color(l.name)}"/><text x="${lx + 15}" y="${ly + 4}">${esc(l.name)} ${pct(l.share)}</text>`;
 }).join('');
 const label = esc(langs.map((l) => `${l.name} ${pct(l.share)}`).join(', '));
@@ -71,12 +82,13 @@ for (const [lang, title] of Object.entries(TITLES)) {
   for (const [theme, t] of Object.entries(THEMES)) {
     await writeFile(
       new URL(`../assets/langs-${lang}-${theme}.svg`, import.meta.url),
-      `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="${title}: ${label}">`
-      + `<rect x="0.5" y="0.5" width="299" height="164" rx="4.5" fill="${t.bg}" stroke="${t.border}"/>`
+      `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="205" viewBox="0 0 300 205" role="img" aria-label="${title}: ${label}">`
+      + `<rect x="0.5" y="0.5" width="299" height="204" rx="4.5" fill="${t.bg}" stroke="${t.border}"/>`
       + `<g font-family="'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif">`
       + `<text x="25" y="35" font-size="18" font-weight="600" fill="${t.title}">${title}</text>`
       + `<clipPath id="r"><rect x="25" y="55" width="${WIDTH}" height="8" rx="4"/></clipPath><g clip-path="url(#r)">${bar}</g>`
-      + `<g font-size="11" fill="${t.text}">${legend}</g></g></svg>\n`,
+      + `<g font-size="11" fill="${t.text}">${legend}</g>`
+      + `<text x="25" y="190" font-size="10" fill="${t.text}" opacity="0.7">${NOTES[lang]}</text></g></svg>\n`,
     );
   }
 }

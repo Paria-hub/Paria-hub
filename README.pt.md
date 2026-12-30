@@ -99,7 +99,7 @@ Mais de 2.900 palavras-chave em inglês, explicadas em francês ou inglês (à e
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-pt-dark.svg">
-    <img height="165" src="./assets/langs-pt-light.svg" alt="Linguagens mais usadas (%)">
+    <img height="205" src="./assets/langs-pt-light.svg" alt="Linguagens mais usadas (%)">
   </picture>
 </p>
 

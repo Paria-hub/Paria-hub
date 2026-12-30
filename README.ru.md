@@ -99,7 +99,7 @@ Markdown и JavaScript, без зависимостей, работает с л�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-ru-dark.svg">
-    <img height="165" src="./assets/langs-ru-light.svg" alt="Самые используемые языки (%)">
+    <img height="205" src="./assets/langs-ru-light.svg" alt="Самые используемые языки (%)">
   </picture>
 </p>
 
