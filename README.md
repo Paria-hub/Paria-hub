@@ -81,6 +81,13 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 [**Documentation**](https://github.com/Paria-hub/promptcade) · [Source code](https://github.com/Paria-hub/promptcade)
 
+## Videos
+
+| **Promptcade + QA Red Team Agent** (EN · 2:07) | **What's New in Promptcade** (EN · 1:10) |
+| :---: | :---: |
+| <a href="https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/presentation_agents_paria_hub_v5_en.mp4"><img src="./assets/presentation-agents-poster.jpg" width="100%" alt="Watch presentation: Promptcade and QA Red Team Agent (English)"></a> | <a href="https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/promptcade-whats-new-en.mp4"><img src="./assets/promptcade-whats-new-poster.jpg" width="100%" alt="Watch video: What's new in Promptcade, PR #13 to #16 (English)"></a> |
+| [Watch / Download MP4](https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/presentation_agents_paria_hub_v5_en.mp4) | [Watch / Download MP4](https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/promptcade-whats-new-en.mp4) |
+
 ## How I work
 
 - **Proof first.** A test with no record of running does not count.
