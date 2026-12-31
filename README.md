@@ -83,6 +83,13 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 [**Documentation**](https://github.com/Paria-hub/promptcade) · [Source code](https://github.com/Paria-hub/promptcade)
 
+## Videos
+
+| **Promptcade + QA Red Team Agent** (EN · 2:07) | **What's New in Promptcade** (EN · 1:10) |
+| :---: | :---: |
+| <a href="https://paria-hub.github.io/Paria-hub/?v=presentation"><img src="./assets/presentation-agents-poster.jpg" width="100%" alt="Watch presentation: Promptcade and QA Red Team Agent (English)"></a> | <a href="https://paria-hub.github.io/Paria-hub/?v=promptcade"><img src="./assets/promptcade-whats-new-poster.jpg" width="100%" alt="Watch video: What's new in Promptcade, PR #13 to #16 (English)"></a> |
+| [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=presentation) | [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=promptcade) |
+
 ## Respec
 
 <a href="https://github.com/Paria-hub/respec">
@@ -103,13 +110,6 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 Zero-dependency installer (`node install.js`), one-command toolchain check (`check-toolchain.ps1` / `.sh`), CI-verified, BYO legal files only.
 
 [**Documentation**](https://github.com/Paria-hub/respec) · [Source code](https://github.com/Paria-hub/respec)
-
-## Videos
-
-| **Promptcade + QA Red Team Agent** (EN · 2:07) | **What's New in Promptcade** (EN · 1:10) |
-| :---: | :---: |
-| <a href="https://paria-hub.github.io/Paria-hub/?v=presentation"><img src="./assets/presentation-agents-poster.jpg" width="100%" alt="Watch presentation: Promptcade and QA Red Team Agent (English)"></a> | <a href="https://paria-hub.github.io/Paria-hub/?v=promptcade"><img src="./assets/promptcade-whats-new-poster.jpg" width="100%" alt="Watch video: What's new in Promptcade, PR #13 to #16 (English)"></a> |
-| [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=presentation) | [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=promptcade) |
 
 ## How I work
 
