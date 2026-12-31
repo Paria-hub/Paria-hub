@@ -85,8 +85,8 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 | **Promptcade + QA Red Team Agent** (EN · 2:07) | **What's New in Promptcade** (EN · 1:10) |
 | :---: | :---: |
-| <a href="https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/presentation_agents_paria_hub_v5_en.mp4"><img src="./assets/presentation-agents-poster.jpg" width="100%" alt="Watch presentation: Promptcade and QA Red Team Agent (English)"></a> | <a href="https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/promptcade-whats-new-en.mp4"><img src="./assets/promptcade-whats-new-poster.jpg" width="100%" alt="Watch video: What's new in Promptcade, PR #13 to #16 (English)"></a> |
-| [Watch / Download MP4](https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/presentation_agents_paria_hub_v5_en.mp4) | [Watch / Download MP4](https://github.com/Paria-hub/Paria-hub/releases/download/media-v1/promptcade-whats-new-en.mp4) |
+| <a href="https://paria-hub.github.io/Paria-hub/?v=presentation"><img src="./assets/presentation-agents-poster.jpg" width="100%" alt="Watch presentation: Promptcade and QA Red Team Agent (English)"></a> | <a href="https://paria-hub.github.io/Paria-hub/?v=promptcade"><img src="./assets/promptcade-whats-new-poster.jpg" width="100%" alt="Watch video: What's new in Promptcade, PR #13 to #16 (English)"></a> |
+| [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=presentation) | [▶ Watch video](https://paria-hub.github.io/Paria-hub/?v=promptcade) |
 
 ## How I work
 
