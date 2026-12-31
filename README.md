@@ -85,6 +85,13 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 
 ## Respec
 
+<a href="https://github.com/Paria-hub/respec">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/respec-dark.svg">
+  <img src="./assets/respec-light.svg" width="100%" alt="Respec">
+</picture>
+</a>
+
 **A token-saving kit that guides beginners through remastering and statically recompiling legally owned games.**
 
 1. **Triage**: identifies format, SHA-256 hash, graphics API and installed build tools (`triage.ps1` / `triage.sh`)
