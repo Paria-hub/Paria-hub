@@ -13,6 +13,8 @@
 
 🕹️ Новое: **[Promptcade](https://github.com/Paria-hub/promptcade)** — **ИИ-агент**, который превращает простую идею игры в точный технический промпт для Unity, Unreal, Blender, Roblox, Godot и веба.
 
+🔧 Новое: **[Respec](https://github.com/Paria-hub/respec)** — **экономящий токены ИИ-набор** для **ремастера** и **статической рекомпиляции** легально приобретённых игр, созданный в симбиозе с **[Freebuff](https://github.com/CodebuffAI/freebuff)**, Claude Code, Codex, Cursor, Gemini CLI, Windsurf и GitHub Copilot.
+
 ## CS2 Life Sim
 
 <p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=ru">
@@ -80,6 +82,27 @@ Markdown и JavaScript, без зависимостей, работает с л�
 Более 2900 ключевых слов на английском с пояснениями на французском или английском (на выбор) и 250 бесплатных ресурсов с указанием лицензий. Первая версия, ещё не проверена на практике.
 
 [**Документация**](https://github.com/Paria-hub/promptcade) · [Исходный код](https://github.com/Paria-hub/promptcade)
+
+## Respec
+
+<a href="https://github.com/Paria-hub/respec">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/respec-dark.svg">
+  <img src="./assets/respec-light.svg" width="100%" alt="Respec">
+</picture>
+</a>
+
+**Экономящий токены набор, который помогает новичкам делать ремастер и статическую рекомпиляцию легальных игр.**
+
+1. **Диагностика**: определяет формат, SHA-256, графический API и установленные инструменты (`triage.ps1` / `triage.sh`)
+2. **Изоляция**: строгая установка `--mode recomp` vs `--mode remaster` (**0 лишнего контекста**), чтобы ИИ не тратил токены впустую
+3. **Автоматизация**: ограниченный цикл `Build → Boot → Log → Revert` (`auto-loop.ps1` / `.sh`), diff Golden Oracle (`oracle-diff.py`), проверка кадров (`frame-check.py`) и общие рецепты SDK
+4. **Безопасный ремастер**: автоматический `_backup/` + откат `RESTORE_ORIGINAL` в 1 клик, пилотный пакет текстур (`chaiNNer` / `Upscayl`) и аккуратный пресет ReShade
+5. **В симбиозе**: работает с **[Freebuff](https://github.com/CodebuffAI/freebuff)** (бесплатный безлимитный CLI), Claude Code, Codex, Gemini CLI, Antigravity, Cursor, Windsurf, GitHub Copilot и веб-чатами
+
+Установщик без зависимостей (`node install.js`), проверка тулчейна одной командой (`check-toolchain.ps1` / `.sh`), проверено CI, только свои легальные файлы (BYO).
+
+[**Документация**](https://github.com/Paria-hub/respec) · [Исходный код](https://github.com/Paria-hub/respec)
 
 ## Как я работаю
 
