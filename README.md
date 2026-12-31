@@ -13,6 +13,8 @@
 
 🕹️ New: **[Promptcade](https://github.com/Paria-hub/promptcade)**, an **AI agent** that turns a plain game idea into a precise technical prompt for Unity, Unreal, Blender, Roblox, Godot and the web.
 
+🔧 New: **[Respec](https://github.com/Paria-hub/respec)**, a **token-saving AI kit** to **remaster** and **statically recompile** legally owned games — built to work in symbiosis with **[Freebuff](https://github.com/CodebuffAI/freebuff)**, Claude Code, Codex, Cursor, Gemini CLI, Windsurf and GitHub Copilot.
+
 ## CS2 Life Sim
 
 <p><a href="https://paria-hub.github.io/cs2-life-sim/?lang=en">
@@ -80,6 +82,20 @@ Markdown and JavaScript, no dependencies, works with any AI model. Nothing start
 2,900+ English keywords, explained in French or English (you choose), and 250+ free resources with their licenses. First version, still to be field-tested.
 
 [**Documentation**](https://github.com/Paria-hub/promptcade) · [Source code](https://github.com/Paria-hub/promptcade)
+
+## Respec
+
+**A token-saving kit that guides beginners through remastering and statically recompiling legally owned games.**
+
+1. **Triage**: identifies format, SHA-256 hash, graphics API and installed build tools (`triage.ps1` / `triage.sh`)
+2. **Isolate**: strict `--mode recomp` vs `--mode remaster` install (**0 cross-track leaks**) so your AI never wastes tokens on the wrong track
+3. **Automate**: bounded `Build → Boot → Log → Revert` loop (`auto-loop.ps1` / `.sh`), Golden Oracle diffing (`oracle-diff.py`), visual frame checks (`frame-check.py`), and shared SDK stub recipes
+4. **Remaster safely**: automatic `_backup/` + 1-click `RESTORE_ORIGINAL`, pilot texture batching (`chaiNNer` / `Upscayl`), and a subtle faithful ReShade preset
+5. **Works in symbiosis**: built for **[Freebuff](https://github.com/CodebuffAI/freebuff)** (free unlimited CLI), Claude Code, Codex, Gemini CLI, Antigravity, Cursor, Windsurf, GitHub Copilot, and web chats
+
+Zero-dependency installer (`node install.js`), one-command toolchain check (`check-toolchain.ps1` / `.sh`), CI-verified, BYO legal files only.
+
+[**Documentation**](https://github.com/Paria-hub/respec) · [Source code](https://github.com/Paria-hub/respec)
 
 ## Videos
 
