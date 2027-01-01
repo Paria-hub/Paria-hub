@@ -106,6 +106,13 @@ Instalador sin dependencias (`node install.js`), verificación de herramientas e
 
 ## Redline
 
+<a href="https://github.com/Paria-hub/redline-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/redline-dark.svg">
+  <img src="./assets/redline-light.svg" width="100%" alt="Redline">
+</picture>
+</a>
+
 **Un agente de revisión de código multinivel basado en estándares de la industria, centrado en Lua/Luau, con perfil Promptcade opcional.**
 
 1. **5 niveles de revisión**: desde `1 · Ligero` (< 30 líneas) hasta `5 · Max` (equipo + juez independiente)

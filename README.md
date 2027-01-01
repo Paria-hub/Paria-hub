@@ -113,6 +113,13 @@ Zero-dependency installer (`node install.js`), one-command toolchain check (`che
 
 ## Redline
 
+<a href="https://github.com/Paria-hub/redline-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/redline-dark.svg">
+  <img src="./assets/redline-light.svg" width="100%" alt="Redline">
+</picture>
+</a>
+
 **A multi-level code review agent built on industry standards, Lua/Luau-first, with optional Promptcade rules.**
 
 1. **5 review levels**: from `1 · Light` (< 30 lines) to `5 · Max` (full team audit with an independent judge)

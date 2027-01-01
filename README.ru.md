@@ -106,6 +106,13 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 ## Redline
 
+<a href="https://github.com/Paria-hub/redline-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/redline-dark.svg">
+  <img src="./assets/redline-light.svg" width="100%" alt="Redline">
+</picture>
+</a>
+
 **Многоуровневый агент для ревью кода по стандартам индустрии с приоритетом Lua/Luau и опциональным профилем Promptcade.**
 
 1. **5 уровней ревью**: от `1 · Лёгкий` (< 30 строк) до `5 · Макс` (команда + независимый судья)
