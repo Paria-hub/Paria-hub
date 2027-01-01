@@ -104,6 +104,18 @@ Markdown и JavaScript, без зависимостей, работает с л�
 
 [**Документация**](https://github.com/Paria-hub/respec) · [Исходный код](https://github.com/Paria-hub/respec)
 
+## Redline
+
+**Многоуровневый агент для ревью кода по стандартам индустрии с приоритетом Lua/Luau и опциональным профилем Promptcade.**
+
+1. **5 уровней ревью**: от `1 · Лёгкий` (< 30 строк) до `5 · Макс` (команда + независимый судья)
+2. **Стандарты индустрии**: `google/eng-practices`, `OWASP/CheatSheetSeries`, `clean-code`, `Conventional Comments`, `pr-agent` и `semgrep`
+3. **Приоритет Lua/Luau**: отдельный чек-лист для Lua 5.1–5.4, Roblox Luau, FiveM, LÖVE2D и Neovim (глобалы, `#t`, `table.remove`, авторитет сервера, SQL, `pcall`, утечки `:Connect`)
+4. **Два профиля**: автономный (`standard`, без Promptcade) или с правилами Promptcade (`promptcade`)
+5. **Два формата + экзамен**: `PRO` или пошаговый `EASY` (5 уровней), установщик без зависимостей (`node install.js`) и Lua-бенчмарк (8 скрытых багов, 3 ловушки)
+
+[**Документация**](https://github.com/Paria-hub/redline-agent) · [Исходный код](https://github.com/Paria-hub/redline-agent)
+
 ## Как я работаю
 
 - **Сначала доказательство.** Тест без записи о запуске не считается.

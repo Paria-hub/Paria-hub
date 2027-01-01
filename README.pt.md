@@ -104,6 +104,18 @@ Instalador sem dependências (`node install.js`), verificação de ferramentas e
 
 [**Documentação**](https://github.com/Paria-hub/respec) · [Código-fonte](https://github.com/Paria-hub/respec)
 
+## Redline
+
+**Um agente de revisão de código multinível baseado nos padrões da indústria, com foco em Lua/Luau e perfil Promptcade opcional.**
+
+1. **5 níveis de revisão**: de `1 · Leve` (< 30 linhas) até `5 · Max` (equipe + juiz independente)
+2. **Padrões da indústria**: `google/eng-practices`, `OWASP/CheatSheetSeries`, `clean-code`, `Conventional Comments`, `pr-agent` e `semgrep`
+3. **Foco em Lua/Luau**: checklist dedicado para Lua 5.1–5.4, Roblox Luau, FiveM, LÖVE2D e Neovim (globais, `#t`, `table.remove`, autoridade do servidor, SQL, `pcall`, vazamentos `:Connect`)
+4. **Duplo perfil**: autônomo (`standard`, sem Promptcade) ou com regras Promptcade (`promptcade`)
+5. **Dois formatos + Exame**: `PRO` ou `FÁCIL` progressivo (5 níveis), instalador sem dependências (`node install.js`) e exame Lua (8 bugs ocultos, 3 armadilhas)
+
+[**Documentação**](https://github.com/Paria-hub/redline-agent) · [Código-fonte](https://github.com/Paria-hub/redline-agent)
+
 ## Como eu trabalho
 
 - **A prova primeiro.** Um teste sem registro de execução não conta.

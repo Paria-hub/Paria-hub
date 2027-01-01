@@ -111,6 +111,18 @@ Zero-dependency installer (`node install.js`), one-command toolchain check (`che
 
 [**Documentation**](https://github.com/Paria-hub/respec) · [Source code](https://github.com/Paria-hub/respec)
 
+## Redline
+
+**A multi-level code review agent built on industry standards, Lua/Luau-first, with optional Promptcade rules.**
+
+1. **5 review levels**: from `1 · Light` (< 30 lines) to `5 · Max` (full team audit with an independent judge)
+2. **Industry standards**: grounded in `google/eng-practices`, `OWASP/CheatSheetSeries`, `clean-code`, `Conventional Comments`, `pr-agent`, and `semgrep`
+3. **Lua/Luau first**: dedicated checklist for Lua 5.1–5.4, Roblox Luau, FiveM, LÖVE2D, and Neovim (globals, `#t`, `table.remove`, server authority, SQL injection, `pcall`, `:Connect` leaks)
+4. **Dual profiles**: works standalone (`standard`, no Promptcade required) or with Promptcade rules (`promptcade`: 100% free, 3 actions max, security kept off GitHub)
+5. **Two report modes + Exam**: `PRO` or progressive `EASY` (5 levels), zero-dependency installer (`node install.js`), and a built-in Lua exam (8 hidden bugs, 3 traps)
+
+[**Documentation**](https://github.com/Paria-hub/redline-agent) · [Source code](https://github.com/Paria-hub/redline-agent)
+
 ## How I work
 
 - **Proof first.** A test with no record of running does not count.
